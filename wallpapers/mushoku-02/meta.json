@@ -1,0 +1,28 @@
+{
+  "id": "mushoku-02",
+  "group": "mushoku",
+  "title": "Roxy sobre la ciudad",
+  "blurb": "Roxy con su sombrero de bruja sentada a la derecha sobre una calle de torres; dos bandas de bruma cruzan, los faroles respiran, un haz de luz recorre la calle, suben motas azules y ella flota despacio.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#3a322c",
+    "opacity": 0.7
+  },
+  "anchors": {
+    "surface-0": "#1e1916",
+    "surface-1": "#241e1a",
+    "surface-2": "#2a231f",
+    "surface-3": "#2a231f",
+    "text-primary": "#f3ece4",
+    "text-secondary": "#d4c9bc",
+    "text-muted": "#a99c8e"
+  },
+  "roles": {
+    "accent": "#8fb4ee",
+    "danger": "#e8705e",
+    "success": "#7cc27a",
+    "warning": "#e9b04f",
+    "pro": "#b79ae6"
+  }
+}

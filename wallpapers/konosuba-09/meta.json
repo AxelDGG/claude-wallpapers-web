@@ -1,0 +1,28 @@
+{
+  "id": "konosuba-09",
+  "group": "konosuba",
+  "title": "Megumin entre brasas",
+  "blurb": "El sombrero y el rostro de Megumin a la derecha entre humo oscuro; suben brasas, la neblina se desliza en dos capas, el brillo de la lava respira y un haz de luz va y viene.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#2a2522",
+    "opacity": 0.66
+  },
+  "anchors": {
+    "surface-0": "#161412",
+    "surface-1": "#1b1816",
+    "surface-2": "#201c19",
+    "surface-3": "#201c19",
+    "text-primary": "#f0e8e0",
+    "text-secondary": "#c9bfb5",
+    "text-muted": "#9a8f85"
+  },
+  "roles": {
+    "accent": "#ff8a3a",
+    "danger": "#ff5a4a",
+    "success": "#7fc27a",
+    "warning": "#f2b84b",
+    "pro": "#c08ad8"
+  }
+}

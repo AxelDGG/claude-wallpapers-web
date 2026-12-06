@@ -1,0 +1,28 @@
+{
+  "id": "frieren-03",
+  "group": "frieren",
+  "title": "Frieren streetwear",
+  "blurb": "Frieren con gafas de sol y cascos, grande a la derecha sobre rojo; una franja de luz barre el fondo, flotan bokeh y motas, late un halo y ella se mece suave.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#2a1a20",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#1e1418",
+    "surface-1": "#261a1f",
+    "surface-2": "#2e2026",
+    "surface-3": "#302228",
+    "text-primary": "#f6ece4",
+    "text-secondary": "#d8c8c4",
+    "text-muted": "#a8969a"
+  },
+  "roles": {
+    "accent": "#7cc8e8",
+    "danger": "#ff6b7a",
+    "success": "#7fcf98",
+    "warning": "#f0b85a",
+    "pro": "#c9a0f0"
+  }
+}

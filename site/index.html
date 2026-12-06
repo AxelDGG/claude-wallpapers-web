@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Wallpapers – animated backdrops for the Claude desktop app</title>
+<meta name="description" content="A gallery of animated SVG wallpapers for the Claude desktop app. Unofficial community project: install any of them with one command.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#gallery">Skip to gallery</a>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Unofficial · community made</p>
+    <h1>Animated backdrops for the Claude desktop app</h1>
+    <p class="lead">Pure-SVG scenes that drift, glow and sway behind your conversations. Pick one, run a single command, and the app wears it. Not affiliated with or endorsed by Anthropic.</p>
+    <p class="hero-links">
+      <a class="btn btn-primary" href="#gallery">Browse wallpapers</a>
+      <a class="btn" href="#install">How to install</a>
+      <a class="btn" href="https://github.com/AxelDGG/claude-wallpapers" rel="noopener">Plugin on GitHub</a>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section id="install" class="wrap install" aria-labelledby="install-h">
+    <h2 id="install-h">Install the plugin</h2>
+    <ol class="steps">
+      <li>
+        <h3>Get the plugin</h3>
+        <p>Clone <a href="https://github.com/AxelDGG/claude-wallpapers" rel="noopener">claude-wallpapers</a> and point the Claude desktop app at it with the <code>CLAUDE_CODE_PLUGIN_DIRS</code> environment variable.</p>
+        <pre><code>git clone https://github.com/AxelDGG/claude-wallpapers
+# then set CLAUDE_CODE_PLUGIN_DIRS to the cloned folder and restart the app</code></pre>
+      </li>
+      <li>
+        <h3>Install a wallpaper</h3>
+        <p>Use the <strong>Copy install command</strong> button on any card below and paste it in the app, or open the plugin panel's <strong>Gallery</strong> tab.</p>
+        <pre><code>/wallpaper install <span class="ph">&lt;id&gt;</span></code></pre>
+      </li>
+    </ol>
+  </section>
+
+  <section id="gallery" class="wrap" aria-labelledby="gallery-h">
+    <div class="gallery-head">
+      <h2 id="gallery-h">Gallery</h2>
+      <p id="count" class="count" aria-live="polite"></p>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="Filter by group"></div>
+    <div id="grid" class="grid" aria-busy="true">
+      <p class="status" id="status">Loading wallpapers…</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>An unofficial community project, not affiliated with Anthropic. “Claude” is a trademark of Anthropic, PBC.</p>
+    <p><a href="https://github.com/AxelDGG/claude-wallpapers" rel="noopener">Plugin</a> · <a href="catalog.json">catalog.json</a></p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "id": "shadow-24",
+  "group": "shadow",
+  "title": "Shadow Garden: banquete",
+  "blurb": "El banquete de Shadow Garden con Zeta y Epsilon a la derecha; el candelabro respira, un destello cruza el techo, titilan chispas y flotan motas doradas.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#2b2024",
+    "opacity": 0.74
+  },
+  "anchors": {
+    "surface-0": "#1d171a",
+    "surface-1": "#241d21",
+    "surface-2": "#2b2327",
+    "surface-3": "#2b2327",
+    "text-primary": "#f6ede2",
+    "text-secondary": "#d8cbbc",
+    "text-muted": "#ab9e90"
+  },
+  "roles": {
+    "accent": "#e6b54c",
+    "danger": "#ea6a5e",
+    "success": "#7cc46a",
+    "warning": "#eaa844",
+    "pro": "#b890ea"
+  }
+}

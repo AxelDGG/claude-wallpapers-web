@@ -1,0 +1,28 @@
+{
+  "id": "rezero-23",
+  "group": "rezero",
+  "title": "Rem chibi",
+  "blurb": "Rem chibi enfurruñada abajo a la derecha sobre un fondo lavanda; suben motas de luz, caen pétalos rosados, la bruma pastel se desliza y un brillo respira tras ella mientras se mece.",
+  "window": "light",
+  "glass": {
+    "blur": 16,
+    "tint": "#eceefb",
+    "opacity": 0.5
+  },
+  "anchors": {
+    "surface-0": "#e3e6f6",
+    "surface-1": "#eceef9",
+    "surface-2": "#f5f6fc",
+    "surface-3": "#f5f6fc",
+    "text-primary": "#272035",
+    "text-secondary": "#433a55",
+    "text-muted": "#5d5672"
+  },
+  "roles": {
+    "accent": "#3d5bc0",
+    "danger": "#b3364a",
+    "success": "#2f7650",
+    "warning": "#8a5a10",
+    "pro": "#8a3ea6"
+  }
+}

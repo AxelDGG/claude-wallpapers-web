@@ -1,0 +1,28 @@
+{
+  "id": "konosuba-14",
+  "group": "konosuba",
+  "title": "Megumin lanza Explosión",
+  "blurb": "Megumin en estilo plano a la derecha alzando su bastón; la gema brilla despacio, los rayos giran lentos a su alrededor, suben chispas y el fondo respira.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#413537",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#2a2224",
+    "surface-1": "#322a2c",
+    "surface-2": "#3a3134",
+    "surface-3": "#3a3134",
+    "text-primary": "#f4ece6",
+    "text-secondary": "#d4c6c0",
+    "text-muted": "#a89a96"
+  },
+  "roles": {
+    "accent": "#8fd0f5",
+    "danger": "#e0574a",
+    "success": "#8cc47a",
+    "warning": "#f2b84b",
+    "pro": "#b48ac8"
+  }
+}

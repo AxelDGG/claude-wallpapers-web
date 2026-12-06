@@ -1,0 +1,28 @@
+{
+  "id": "frieren-07",
+  "group": "frieren",
+  "title": "Frieren mímico",
+  "blurb": "Frieren asomada dentro de un cofre mímico, a la derecha sobre negro; brilla un reflejo lento, laten un halo y unas chispas, y suben motas entre neblina que se desliza.",
+  "window": "dark",
+  "glass": {
+    "blur": 16,
+    "tint": "#121412",
+    "opacity": 0.5
+  },
+  "anchors": {
+    "surface-0": "#0e0f0e",
+    "surface-1": "#151715",
+    "surface-2": "#1b1e1b",
+    "surface-3": "#1d201d",
+    "text-primary": "#eef0dc",
+    "text-secondary": "#c6ccb2",
+    "text-muted": "#929a88"
+  },
+  "roles": {
+    "accent": "#a9dcc6",
+    "danger": "#e2716a",
+    "success": "#86c891",
+    "warning": "#dcb65a",
+    "pro": "#b9a2e2"
+  }
+}

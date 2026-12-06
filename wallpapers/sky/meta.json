@@ -1,0 +1,28 @@
+{
+  "id": "sky",
+  "group": "originals",
+  "title": "Sky",
+  "blurb": "Un cielo claro sobre colinas verdes; las nubes cruzan despacio, el sol respira y el pasto se mece.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#eaf2fc",
+    "opacity": 0.5
+  },
+  "anchors": {
+    "surface-0": "#e6effa",
+    "surface-1": "#eff5fc",
+    "surface-2": "#f7fafe",
+    "surface-3": "#f7fafe",
+    "text-primary": "#0e1d3b",
+    "text-secondary": "#2a3c60",
+    "text-muted": "#475878"
+  },
+  "roles": {
+    "accent": "#1858c8",
+    "danger": "#c0392b",
+    "success": "#3d8a34",
+    "warning": "#b7791f",
+    "pro": "#6a52c4"
+  }
+}

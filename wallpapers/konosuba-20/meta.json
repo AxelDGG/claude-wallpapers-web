@@ -1,0 +1,28 @@
+{
+  "id": "konosuba-20",
+  "group": "konosuba",
+  "title": "Chomusuke en llamas",
+  "blurb": "El logo de Chomusuke a la derecha sobre marrón; las llamas titilan muy despacio, suben brasas, el humo se desliza en dos capas y el resplandor detrás respira.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#402a2a",
+    "opacity": 0.55
+  },
+  "anchors": {
+    "surface-0": "#2a1b1b",
+    "surface-1": "#321f1f",
+    "surface-2": "#3a2525",
+    "surface-3": "#3a2525",
+    "text-primary": "#f6ece4",
+    "text-secondary": "#d6c4bc",
+    "text-muted": "#ab9890"
+  },
+  "roles": {
+    "accent": "#ffbf3f",
+    "danger": "#e04848",
+    "success": "#86c070",
+    "warning": "#f0a830",
+    "pro": "#a08ac0"
+  }
+}

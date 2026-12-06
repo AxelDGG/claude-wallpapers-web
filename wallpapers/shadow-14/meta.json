@@ -1,0 +1,28 @@
+{
+  "id": "shadow-14",
+  "group": "shadow",
+  "title": "Hilos de luz violeta",
+  "blurb": "John Smith a la derecha entre hilos de luz violeta; los rayos se deslizan y centellean, el resplandor respira, la bruma se mueve y titilan las motas.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#120f2a",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#0f0d20",
+    "surface-1": "#151228",
+    "surface-2": "#1b1731",
+    "surface-3": "#1b1731",
+    "text-primary": "#f0eeff",
+    "text-secondary": "#cdc8ee",
+    "text-muted": "#a19cc8"
+  },
+  "roles": {
+    "accent": "#a08cff",
+    "danger": "#ff6b8a",
+    "success": "#5fd0a0",
+    "warning": "#f0b44c",
+    "pro": "#e07cff"
+  }
+}

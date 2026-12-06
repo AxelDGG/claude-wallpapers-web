@@ -1,0 +1,28 @@
+{
+  "id": "shadow-01",
+  "group": "shadow",
+  "title": "Shadow Garden: selfie",
+  "blurb": "Alpha en primer plano a la derecha con sus compañeras; la luz del candelabro respira, un destello recorre el techo, brillan chispas y flotan motas doradas.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#2a2128",
+    "opacity": 0.72
+  },
+  "anchors": {
+    "surface-0": "#1c171b",
+    "surface-1": "#221c21",
+    "surface-2": "#282126",
+    "surface-3": "#282126",
+    "text-primary": "#f4ece0",
+    "text-secondary": "#d4c8b8",
+    "text-muted": "#a89c8c"
+  },
+  "roles": {
+    "accent": "#e0b44a",
+    "danger": "#e8665e",
+    "success": "#6cbf6a",
+    "warning": "#e8a640",
+    "pro": "#b48ce8"
+  }
+}

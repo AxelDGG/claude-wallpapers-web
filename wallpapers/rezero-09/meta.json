@@ -1,0 +1,28 @@
+{
+  "id": "rezero-09",
+  "group": "rezero",
+  "title": "Rem en el prado",
+  "blurb": "Rem con su uniforme de doncella tiende los brazos a la derecha sobre un cielo azul y un prado verde; las nubes se deslizan en dos bancos, los árboles se mueven apenas, el sol respira y un brillo cruza el cielo.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e8f0f9",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dde7f2",
+    "surface-1": "#e7eef7",
+    "surface-2": "#f1f6fb",
+    "surface-3": "#f1f6fb",
+    "text-primary": "#172338",
+    "text-secondary": "#33425b",
+    "text-muted": "#4f5d75"
+  },
+  "roles": {
+    "accent": "#1f5fae",
+    "danger": "#b0304a",
+    "success": "#3a7a2a",
+    "warning": "#8a5c0c",
+    "pro": "#7a3d9e"
+  }
+}

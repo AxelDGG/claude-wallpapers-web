@@ -1,0 +1,28 @@
+{
+  "id": "konosuba-08",
+  "group": "konosuba",
+  "title": "Megumin sonriente",
+  "blurb": "Megumin con su vestido rojo a la derecha sobre crema; ella se mece, su corazoncito late, suben corazones y dos capas de burbujas rosadas flotan despacio.",
+  "window": "light",
+  "glass": {
+    "blur": 16,
+    "tint": "#f3ece2",
+    "opacity": 0.5
+  },
+  "anchors": {
+    "surface-0": "#ebe2d5",
+    "surface-1": "#f1eae0",
+    "surface-2": "#f7f2eb",
+    "surface-3": "#f7f2eb",
+    "text-primary": "#2b201c",
+    "text-secondary": "#4a3b35",
+    "text-muted": "#6a5850"
+  },
+  "roles": {
+    "accent": "#a8232e",
+    "danger": "#b0302a",
+    "success": "#3d7339",
+    "warning": "#8a5a12",
+    "pro": "#8a4a78"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "boticaria-08",
+  "group": "boticaria",
+  "title": "Maomao al amanecer",
+  "blurb": "Maomao camina a la derecha por el patio del palacio; las nubes pasan, el sol respira entre rayos que giran y las hojas flotan y cruzan con el viento.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e4f1f1",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dce7eb",
+    "surface-1": "#e7eff2",
+    "surface-2": "#f2f7f8",
+    "surface-3": "#f2f7f8",
+    "text-primary": "#1c2333",
+    "text-secondary": "#3a4458",
+    "text-muted": "#58627a"
+  },
+  "roles": {
+    "accent": "#1d6aa0",
+    "danger": "#b03a3c",
+    "success": "#2f7638",
+    "warning": "#8a5a0c",
+    "pro": "#7a4c98"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rezero-17",
+  "group": "rezero",
+  "title": "Rem en el bosque",
+  "blurb": "Rem sonriente a la derecha en un bosque azul de noche; suben motas de luz que titilan, los haces de luz entre los troncos respiran, la niebla se desliza y un halo late tras ella.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#1a2142",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#131a31",
+    "surface-1": "#18203b",
+    "surface-2": "#1d2645",
+    "surface-3": "#1d2645",
+    "text-primary": "#e8ecfa",
+    "text-secondary": "#c3cbe6",
+    "text-muted": "#97a1c6"
+  },
+  "roles": {
+    "accent": "#8fa6ff",
+    "danger": "#ff7d8c",
+    "success": "#6fd49a",
+    "warning": "#f0c060",
+    "pro": "#c59cff"
+  }
+}

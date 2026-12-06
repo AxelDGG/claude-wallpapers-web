@@ -1,0 +1,28 @@
+{
+  "id": "konosuba-10",
+  "group": "konosuba",
+  "title": "Puente del bosque",
+  "blurb": "Bosque musgoso con el puente de piedra y Megumin a la derecha; los rayos de sol titilan, flotan motas de luz, el agua destella y la bruma cruza el arroyo.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#1f2a24",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#121a16",
+    "surface-1": "#17201b",
+    "surface-2": "#1c2620",
+    "surface-3": "#1c2620",
+    "text-primary": "#eef2e8",
+    "text-secondary": "#c4ccc0",
+    "text-muted": "#94a08f"
+  },
+  "roles": {
+    "accent": "#b5cf6a",
+    "danger": "#e0604f",
+    "success": "#8ccf6a",
+    "warning": "#e8c25a",
+    "pro": "#b48ad0"
+  }
+}

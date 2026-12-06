@@ -1,0 +1,12 @@
+{
+  "name": "claude-wallpapers-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gallery and catalog of animated SVG wallpapers for the (unofficial) claude-wallpapers plugin.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "python -m http.server -d public 8080"
+  }
+}

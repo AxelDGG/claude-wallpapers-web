@@ -1,0 +1,28 @@
+{
+  "id": "shadow-13",
+  "group": "shadow",
+  "title": "Beta bajo la luna",
+  "blurb": "La espadachina de pelo blanco a la derecha ante la luna llena; el halo lunar respira, titilan las estrellas, pasan nubes de bruma y la ciudad se desplaza con sus ventanas encendidas.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#151a4a",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#10132e",
+    "surface-1": "#161a38",
+    "surface-2": "#1d2142",
+    "surface-3": "#1d2142",
+    "text-primary": "#eef1ff",
+    "text-secondary": "#ccd2f0",
+    "text-muted": "#9fa6cc"
+  },
+  "roles": {
+    "accent": "#9fb4ff",
+    "danger": "#ff6b7a",
+    "success": "#4fd08a",
+    "warning": "#e8b85a",
+    "pro": "#d49cff"
+  }
+}

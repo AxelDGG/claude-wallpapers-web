@@ -1,0 +1,28 @@
+{
+  "id": "mushoku-21",
+  "group": "mushoku",
+  "title": "La colina de Roxy",
+  "blurb": "Roxy y Rudeus sentados en un tronco a la derecha de una colina; dos bancos de nubes pasan a distinto ritmo, los rayos de sol giran despacio, la luz respira, la colina se desliza y flotan motas.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#efe8f2",
+    "opacity": 0.55
+  },
+  "anchors": {
+    "surface-0": "#e6e0ec",
+    "surface-1": "#eee9f2",
+    "surface-2": "#f6f3f8",
+    "surface-3": "#f6f3f8",
+    "text-primary": "#2a2436",
+    "text-secondary": "#4a4258",
+    "text-muted": "#625870"
+  },
+  "roles": {
+    "accent": "#6a4fa0",
+    "danger": "#b23a4a",
+    "success": "#4a7228",
+    "warning": "#8a5e10",
+    "pro": "#8a4f9a"
+  }
+}

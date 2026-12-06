@@ -1,0 +1,28 @@
+{
+  "id": "boticaria-18",
+  "group": "boticaria",
+  "title": "Maomao bajo las estrellas",
+  "blurb": "Maomao sentada a la derecha bajo un cielo nocturno azul; las estrellas titilan, bandas de bruma cruzan despacio, caen copos y un resplandor respira.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#0a2c5e",
+    "opacity": 0.5
+  },
+  "anchors": {
+    "surface-0": "#0b1830",
+    "surface-1": "#10203b",
+    "surface-2": "#162946",
+    "surface-3": "#162946",
+    "text-primary": "#eaf2fc",
+    "text-secondary": "#bccde3",
+    "text-muted": "#91a8c6"
+  },
+  "roles": {
+    "accent": "#45b4e2",
+    "danger": "#ec7a70",
+    "success": "#5fc48e",
+    "warning": "#e6b75e",
+    "pro": "#ad9ef2"
+  }
+}

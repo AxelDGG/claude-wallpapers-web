@@ -1,0 +1,28 @@
+{
+  "id": "mushoku-19",
+  "group": "mushoku",
+  "title": "Sylphie entre lirios",
+  "blurb": "Sylphie dormida entre lirios blancos a la derecha; los lirios se mecen en tres grupos, la hierba se desliza, una luz suave respira y la barre, y caen pétalos.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#13301f",
+    "opacity": 0.66
+  },
+  "anchors": {
+    "surface-0": "#0f1f17",
+    "surface-1": "#14271d",
+    "surface-2": "#1a2f24",
+    "surface-3": "#1a2f24",
+    "text-primary": "#eef4ee",
+    "text-secondary": "#c8d6cc",
+    "text-muted": "#9cb0a3"
+  },
+  "roles": {
+    "accent": "#6cc9b8",
+    "danger": "#e8706a",
+    "success": "#7cc76e",
+    "warning": "#e3b04a",
+    "pro": "#b79ae0"
+  }
+}

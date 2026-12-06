@@ -1,0 +1,28 @@
+{
+  "id": "mushoku-06",
+  "group": "mushoku",
+  "title": "Sylphie bajo el árbol",
+  "blurb": "Sylphie sentada bajo el gran árbol a la derecha, con molinos y cielo azul; las nubes pasan en dos grupos, la copa y la hierba se mecen, caen hojas y la luz del sol respira.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e6f2fa",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#d6e9f5",
+    "surface-1": "#e3f0f8",
+    "surface-2": "#eff6fb",
+    "surface-3": "#eff6fb",
+    "text-primary": "#14283a",
+    "text-secondary": "#2f4558",
+    "text-muted": "#455b6b"
+  },
+  "roles": {
+    "accent": "#1a659a",
+    "danger": "#b03a28",
+    "success": "#2c7036",
+    "warning": "#835306",
+    "pro": "#7048a0"
+  }
+}

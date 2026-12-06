@@ -1,0 +1,28 @@
+{
+  "id": "frieren-04",
+  "group": "frieren",
+  "title": "Fern streetwear",
+  "blurb": "Fern con gafas redondas y chaqueta, grande a la derecha sobre rojo anaranjado; una franja de luz barre el fondo, flotan bokeh y motas, late un halo y ella se mece suave.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#2b1c18",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#1f1512",
+    "surface-1": "#281c18",
+    "surface-2": "#30231e",
+    "surface-3": "#322520",
+    "text-primary": "#f8eee2",
+    "text-secondary": "#dccabd",
+    "text-muted": "#ab978c"
+  },
+  "roles": {
+    "accent": "#8fd6c4",
+    "danger": "#ff7a6a",
+    "success": "#86cf8f",
+    "warning": "#e8b860",
+    "pro": "#b48cf0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "mushoku-01",
+  "group": "mushoku",
+  "title": "Eris en el cielo pastel",
+  "blurb": "Eris a la derecha bajo un cielo pastel; dos bancos de nubes pasan a distinto ritmo, su melena roja ondea, revolotean mariposas blancas, la luz respira y las montañas se desplazan apenas.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e4e0f2",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#dcd8ee",
+    "surface-1": "#e8e4f4",
+    "surface-2": "#f3f1fa",
+    "surface-3": "#f3f1fa",
+    "text-primary": "#24203a",
+    "text-secondary": "#433d5c",
+    "text-muted": "#58526f"
+  },
+  "roles": {
+    "accent": "#a81f4f",
+    "danger": "#b02a2a",
+    "success": "#3a7036",
+    "warning": "#85560e",
+    "pro": "#6a44a8"
+  }
+}

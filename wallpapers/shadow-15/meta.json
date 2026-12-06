@@ -1,0 +1,28 @@
+{
+  "id": "shadow-15",
+  "group": "shadow",
+  "title": "Shadow Garden al completo",
+  "blurb": "Todo Shadow Garden agrupado hacia la derecha sobre un cielo lila; los rayos de luz giran despacio, flotan orbes y motas, y destellan chispas.",
+  "window": "light",
+  "glass": {
+    "blur": 20,
+    "tint": "#eef0ff",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dfe2f6",
+    "surface-1": "#e8eafa",
+    "surface-2": "#f2f3fd",
+    "surface-3": "#f2f3fd",
+    "text-primary": "#1c1d33",
+    "text-secondary": "#3a3c58",
+    "text-muted": "#5a5d7a"
+  },
+  "roles": {
+    "accent": "#4b45b8",
+    "danger": "#b8323f",
+    "success": "#2f7a4a",
+    "warning": "#8c5d10",
+    "pro": "#7a3fa8"
+  }
+}

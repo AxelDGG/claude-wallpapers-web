@@ -1,0 +1,28 @@
+{
+  "id": "boticaria-04",
+  "group": "boticaria",
+  "title": "El caqui de Maomao",
+  "blurb": "Maomao en el caqui y Jinshi con la escalera a la derecha sobre papel crema; el árbol se mece, caen hojas naranjas despacio y una luz cálida respira.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#f7f2e6",
+    "opacity": 0.5
+  },
+  "anchors": {
+    "surface-0": "#ebe3d1",
+    "surface-1": "#f2ede0",
+    "surface-2": "#f9f6ee",
+    "surface-3": "#f9f6ee",
+    "text-primary": "#2c2620",
+    "text-secondary": "#4b433a",
+    "text-muted": "#695f50"
+  },
+  "roles": {
+    "accent": "#b0521e",
+    "danger": "#b0382d",
+    "success": "#4a7738",
+    "warning": "#8a5d12",
+    "pro": "#5a4b8c"
+  }
+}

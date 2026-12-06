@@ -1,0 +1,28 @@
+{
+  "id": "rezero-24",
+  "group": "rezero",
+  "title": "Ram y Rem bajo las estrellas",
+  "blurb": "Ram a la izquierda y Rem a la derecha en una noche estrellada; las dos mariposas brillan y revolotean, las luces titilan, suben chispas rosas y azules y la nebulosa respira.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#1a1630",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#15122a",
+    "surface-1": "#1b1734",
+    "surface-2": "#211c3d",
+    "surface-3": "#211c3d",
+    "text-primary": "#eeeaf8",
+    "text-secondary": "#cbc4e2",
+    "text-muted": "#a39cc0"
+  },
+  "roles": {
+    "accent": "#7fc0ff",
+    "danger": "#ff7d97",
+    "success": "#73d6a0",
+    "warning": "#f1c062",
+    "pro": "#f08ad8"
+  }
+}

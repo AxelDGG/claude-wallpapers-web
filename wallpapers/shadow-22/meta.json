@@ -1,0 +1,28 @@
+{
+  "id": "shadow-22",
+  "group": "shadow",
+  "title": "Shadow y la luna llena",
+  "blurb": "Shadow a la derecha ante la luna llena; el halo lunar respira, la bruma azul y violeta se desliza, titilan las estrellas y flotan chispas.",
+  "window": "dark",
+  "glass": {
+    "blur": 20,
+    "tint": "#1e1a4a",
+    "opacity": 0.68
+  },
+  "anchors": {
+    "surface-0": "#15132e",
+    "surface-1": "#1b1838",
+    "surface-2": "#221e42",
+    "surface-3": "#221e42",
+    "text-primary": "#f0eeff",
+    "text-secondary": "#cfcaf0",
+    "text-muted": "#a29dcc"
+  },
+  "roles": {
+    "accent": "#a99bff",
+    "danger": "#ff6b8a",
+    "success": "#5fd0a0",
+    "warning": "#f0b44c",
+    "pro": "#e07cff"
+  }
+}

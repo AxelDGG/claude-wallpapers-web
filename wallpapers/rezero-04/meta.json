@@ -1,0 +1,28 @@
+{
+  "id": "rezero-04",
+  "group": "rezero",
+  "title": "Rem y las cadenas",
+  "blurb": "Rem herida a la derecha sobre un fondo gris claro; caen esquirlas y pétalos celestes, la bruma se desliza, las cadenas se mecen y la luz respira tras ella.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#eeeff1",
+    "opacity": 0.6
+  },
+  "anchors": {
+    "surface-0": "#dfe0e3",
+    "surface-1": "#e9eaec",
+    "surface-2": "#f3f4f5",
+    "surface-3": "#f3f4f5",
+    "text-primary": "#1f2430",
+    "text-secondary": "#3b4250",
+    "text-muted": "#565e6c"
+  },
+  "roles": {
+    "accent": "#1f6e9e",
+    "danger": "#a8243a",
+    "success": "#3a6e4a",
+    "warning": "#85580f",
+    "pro": "#6c4a9a"
+  }
+}

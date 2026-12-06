@@ -1,0 +1,28 @@
+{
+  "id": "frieren-15",
+  "group": "frieren",
+  "title": "Frieren en el estanque",
+  "blurb": "Frieren de vestido blanco flotando en un estanque del bosque, a la derecha; los rayos de sol oscilan y titilan, laten las flores luminosas, brilla el agua y suben luciérnagas.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#23383a",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#142224",
+    "surface-1": "#1a2a2c",
+    "surface-2": "#213335",
+    "surface-3": "#233638",
+    "text-primary": "#eef6ee",
+    "text-secondary": "#c8d8cc",
+    "text-muted": "#93a69c"
+  },
+  "roles": {
+    "accent": "#7fd6b8",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

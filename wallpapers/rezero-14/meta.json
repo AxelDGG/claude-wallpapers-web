@@ -1,0 +1,28 @@
+{
+  "id": "rezero-14",
+  "group": "rezero",
+  "title": "Rem y el castillo",
+  "blurb": "Rem de perfil a la derecha y un castillo sobre la colina a la izquierda; las nubes se deslizan, los rayos de sol giran despacio, el brillo respira y la colina se mueve apenas.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#eeedf6",
+    "opacity": 0.55
+  },
+  "anchors": {
+    "surface-0": "#e2e1ee",
+    "surface-1": "#ebeaf3",
+    "surface-2": "#f4f3f9",
+    "surface-3": "#f4f3f9",
+    "text-primary": "#23212f",
+    "text-secondary": "#3f3c50",
+    "text-muted": "#5a566c"
+  },
+  "roles": {
+    "accent": "#5a4fb8",
+    "danger": "#ad3048",
+    "success": "#3b6b3f",
+    "warning": "#865a12",
+    "pro": "#8c3f8e"
+  }
+}

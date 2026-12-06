@@ -1,0 +1,28 @@
+{
+  "id": "frieren-01",
+  "group": "frieren",
+  "title": "Frieren y Fern en el sofá",
+  "blurb": "Fern y Frieren con trajes amarillos en el sofá, a la derecha; las cortinas laten con un brillo cálido, giran rayos suaves, deriva la neblina y flotan motas de polvo.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#1f1a0c",
+    "opacity": 0.68
+  },
+  "anchors": {
+    "surface-0": "#15120a",
+    "surface-1": "#1c180e",
+    "surface-2": "#231e12",
+    "surface-3": "#262014",
+    "text-primary": "#f6ecc8",
+    "text-secondary": "#d6c9a0",
+    "text-muted": "#a89c78"
+  },
+  "roles": {
+    "accent": "#e8c24a",
+    "danger": "#e8665a",
+    "success": "#8fcf7a",
+    "warning": "#f09a3c",
+    "pro": "#c49be6"
+  }
+}

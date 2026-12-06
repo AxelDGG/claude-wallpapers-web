@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-02",
+  "group": "minecraft",
+  "title": "Bosque de abedules",
+  "blurb": "Alex y Steve descansan a la derecha en un bosque de abedules; la abeja revolotea, pasan abejitas, los destellos titilan, rayos de luz respiran y caen hojitas cuadradas.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e5f1e9",
+    "opacity": 0.68
+  },
+  "anchors": {
+    "surface-0": "#d9e7e2",
+    "surface-1": "#e5eeeb",
+    "surface-2": "#f0f6f3",
+    "surface-3": "#f0f6f3",
+    "text-primary": "#1b2a24",
+    "text-secondary": "#33473e",
+    "text-muted": "#50645a"
+  },
+  "roles": {
+    "accent": "#21708f",
+    "danger": "#b33f29",
+    "success": "#3b7823",
+    "warning": "#8a6210",
+    "pro": "#6a4f9f"
+  }
+}

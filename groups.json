@@ -1,0 +1,34 @@
+[
+  {
+    "id": "originals",
+    "label": "Originals"
+  },
+  {
+    "id": "shadow",
+    "label": "Shadow Garden"
+  },
+  {
+    "id": "boticaria",
+    "label": "Diarios de la boticaria"
+  },
+  {
+    "id": "rezero",
+    "label": "Re:Zero"
+  },
+  {
+    "id": "frieren",
+    "label": "Frieren"
+  },
+  {
+    "id": "konosuba",
+    "label": "Konosuba"
+  },
+  {
+    "id": "mushoku",
+    "label": "Mushoku Tensei"
+  },
+  {
+    "id": "minecraft",
+    "label": "Minecraft"
+  }
+]

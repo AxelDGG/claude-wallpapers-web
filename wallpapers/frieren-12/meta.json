@@ -1,0 +1,28 @@
+{
+  "id": "frieren-12",
+  "group": "frieren",
+  "title": "Frieren entre flores azules",
+  "blurb": "Frieren tumbada entre flores azules junto a Himmel, a la derecha; caen pétalos que giran con el viento, la luz moteada respira y se desliza y un brillo suave late sobre ella.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e2eef1",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d9e8ec",
+    "surface-1": "#e3eff2",
+    "surface-2": "#edf5f7",
+    "surface-3": "#edf5f7",
+    "text-primary": "#14262e",
+    "text-secondary": "#2f4650",
+    "text-muted": "#4f6670"
+  },
+  "roles": {
+    "accent": "#1f6f8f",
+    "danger": "#b23a4e",
+    "success": "#3d7a3a",
+    "warning": "#8a5c12",
+    "pro": "#6a4fa0"
+  }
+}

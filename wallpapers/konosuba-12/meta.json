@@ -1,0 +1,28 @@
+{
+  "id": "konosuba-12",
+  "group": "konosuba",
+  "title": "Megumin en la pradera",
+  "blurb": "Megumin sentada en la hierba a la derecha, con su sombrero y su bastón en el prado; las nubes se deslizan en dos capas, el resplandor del cielo respira y flotan destellos.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#eef2f2",
+    "opacity": 0.56
+  },
+  "anchors": {
+    "surface-0": "#e3e9ea",
+    "surface-1": "#ecf0f0",
+    "surface-2": "#f5f7f7",
+    "surface-3": "#f5f7f7",
+    "text-primary": "#1f2226",
+    "text-secondary": "#3d434a",
+    "text-muted": "#5c636b"
+  },
+  "roles": {
+    "accent": "#a8282e",
+    "danger": "#b3261e",
+    "success": "#3b7a34",
+    "warning": "#8a5d0e",
+    "pro": "#5a3f8a"
+  }
+}
