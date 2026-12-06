@@ -1,8 +1,8 @@
 {
   "id": "shadow-15",
   "group": "shadow",
-  "title": "Shadow Garden al completo",
-  "blurb": "Todo Shadow Garden agrupado hacia la derecha sobre un cielo lila; los rayos de luz giran despacio, flotan orbes y motas, y destellan chispas.",
+  "title": "The Whole Shadow Garden",
+  "blurb": "All of Shadow Garden grouped toward the right under a lilac sky; light rays turn slowly, orbs and motes float, and sparks flash.",
   "window": "light",
   "glass": {
     "blur": 20,

@@ -28,12 +28,18 @@
 <main>
   <section id="install" class="wrap install" aria-labelledby="install-h">
     <h2 id="install-h">Install the plugin</h2>
+    <p class="muted">Needs a recent version of Claude Code. Pick one of the two ways to get the plugin.</p>
     <ol class="steps">
       <li>
-        <h3>Get the plugin</h3>
-        <p>Clone <a href="https://github.com/AxelDGG/claude-wallpapers" rel="noopener">claude-wallpapers</a> and point the Claude desktop app at it with the <code>CLAUDE_CODE_PLUGIN_DIRS</code> environment variable.</p>
-        <pre><code>git clone https://github.com/AxelDGG/claude-wallpapers
-# then set CLAUDE_CODE_PLUGIN_DIRS to the cloned folder and restart the app</code></pre>
+        <h3>Option A — marketplace</h3>
+        <p>In the Claude desktop app, add the marketplace and install the plugin:</p>
+        <pre><code>/plugin marketplace add AxelDGG/claude-wallpapers
+/plugin install wallpapers-for-claude@wallpapers-for-claude</code></pre>
+      </li>
+      <li>
+        <h3>Option B — clone it</h3>
+        <p>Clone <a href="https://github.com/AxelDGG/claude-wallpapers" rel="noopener">claude-wallpapers</a> and point the app at it with the <code>CLAUDE_CODE_PLUGIN_DIRS</code> environment variable, then restart the app.</p>
+        <pre><code>git clone https://github.com/AxelDGG/claude-wallpapers</code></pre>
       </li>
       <li>
         <h3>Install a wallpaper</h3>
@@ -46,7 +52,7 @@
   <section id="gallery" class="wrap" aria-labelledby="gallery-h">
     <div class="gallery-head">
       <h2 id="gallery-h">Gallery</h2>
-      <p id="count" class="count" aria-live="polite"></p>
+      <div class="head-tools"><p id="count" class="count" aria-live="polite"></p><button type="button" id="pause" class="btn btn-sm" aria-pressed="false">Pause animations</button></div>
     </div>
     <div id="chips" class="chips" role="group" aria-label="Filter by group"></div>
     <div id="grid" class="grid" aria-busy="true">

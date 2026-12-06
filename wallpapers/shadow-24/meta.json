@@ -1,8 +1,8 @@
 {
   "id": "shadow-24",
   "group": "shadow",
-  "title": "Shadow Garden: banquete",
-  "blurb": "El banquete de Shadow Garden con Zeta y Epsilon a la derecha; el candelabro respira, un destello cruza el techo, titilan chispas y flotan motas doradas.",
+  "title": "Shadow Garden: Banquet",
+  "blurb": "The Shadow Garden banquet with Zeta and Epsilon on the right; the candelabra breathes, a flash crosses the ceiling, sparks twinkle and golden motes float.",
   "window": "dark",
   "glass": {
     "blur": 20,

@@ -1,8 +1,8 @@
 {
   "id": "shadow-01",
   "group": "shadow",
-  "title": "Shadow Garden: selfie",
-  "blurb": "Alpha en primer plano a la derecha con sus compañeras; la luz del candelabro respira, un destello recorre el techo, brillan chispas y flotan motas doradas.",
+  "title": "Shadow Garden: Selfie",
+  "blurb": "Alpha in the foreground on the right with her companions; the candelabra light breathes, a flash runs across the ceiling, sparks shine and golden motes float.",
   "window": "dark",
   "glass": {
     "blur": 20,

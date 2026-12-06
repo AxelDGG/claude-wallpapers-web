@@ -1,8 +1,8 @@
 {
   "id": "frieren-07",
   "group": "frieren",
-  "title": "Frieren mímico",
-  "blurb": "Frieren asomada dentro de un cofre mímico, a la derecha sobre negro; brilla un reflejo lento, laten un halo y unas chispas, y suben motas entre neblina que se desliza.",
+  "title": "Frieren the Mimic",
+  "blurb": "Frieren peeking out of a mimic chest, on the right over black; a slow reflection shines, a halo and some sparks pulse, and motes rise through drifting mist.",
   "window": "dark",
   "glass": {
     "blur": 16,

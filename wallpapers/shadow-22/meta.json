@@ -1,8 +1,8 @@
 {
   "id": "shadow-22",
   "group": "shadow",
-  "title": "Shadow y la luna llena",
-  "blurb": "Shadow a la derecha ante la luna llena; el halo lunar respira, la bruma azul y violeta se desliza, titilan las estrellas y flotan chispas.",
+  "title": "Shadow and the Full Moon",
+  "blurb": "Shadow on the right before the full moon; the moon halo breathes, blue and violet mist slides, stars twinkle and sparks float.",
   "window": "dark",
   "glass": {
     "blur": 20,

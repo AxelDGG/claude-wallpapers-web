@@ -1,8 +1,8 @@
 {
   "id": "konosuba-10",
   "group": "konosuba",
-  "title": "Puente del bosque",
-  "blurb": "Bosque musgoso con el puente de piedra y Megumin a la derecha; los rayos de sol titilan, flotan motas de luz, el agua destella y la bruma cruza el arroyo.",
+  "title": "Forest Bridge",
+  "blurb": "A mossy forest with the stone bridge and Megumin on the right; the sunbeams twinkle, motes of light float, the water sparkles and mist crosses the stream.",
   "window": "dark",
   "glass": {
     "blur": 20,

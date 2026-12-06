@@ -26,32 +26,70 @@
     return ok
   }
 
-  function mountImg(thumb, w) {
-    const img = el('img', { src: w.file, alt: `Animated preview of ${w.title}`, loading: 'lazy', decoding: 'async', width: 1920, height: 1080 })
-    thumb.prepend(img)
-    return img
+  // Animation state: previews run unless the user (or reduced-motion) paused them.
+  let paused = reduced.matches
+  const thumbs = new Set()
+
+  function setThumb(t, mode) {
+    // mode: 'play' (live animated img) | 'still' (frozen frame) | 'idle' (colour placeholder + play button)
+    const { w, node } = t
+    node.querySelectorAll('img, canvas, .play').forEach((n) => n.remove())
+    t.mode = mode
+    if (mode === 'play') {
+      node.prepend(el('img', { src: w.file, alt: `Animated preview of ${w.title}`, loading: 'lazy', decoding: 'async', width: 1920, height: 1080 }))
+    } else {
+      const play = el('button', { type: 'button', className: 'btn play', textContent: 'Play preview' })
+      play.setAttribute('aria-label', `Play animated preview of ${w.title}`)
+      play.addEventListener('click', () => setThumb(t, 'play'))
+      node.append(play)
+    }
   }
+
+  function freeze(t) {
+    const img = t.node.querySelector('img')
+    if (!img || !img.complete || !img.naturalWidth) return setThumb(t, 'idle')
+    try {
+      const c = el('canvas', { width: 960, height: 540 })
+      c.getContext('2d').drawImage(img, 0, 0, 960, 540)
+      c.setAttribute('role', 'img')
+      c.setAttribute('aria-label', `Still preview of ${t.w.title}`)
+      c.toDataURL() // throws if tainted
+      img.replaceWith(c)
+      t.mode = 'still'
+      t.node.querySelectorAll('.play').forEach((n) => n.remove())
+      const play = el('button', { type: 'button', className: 'btn play', textContent: 'Play preview' })
+      play.setAttribute('aria-label', `Play animated preview of ${t.w.title}`)
+      play.addEventListener('click', () => setThumb(t, 'play'))
+      t.node.append(play)
+    } catch { setThumb(t, 'idle') }
+  }
+
+  const pauseBtn = document.getElementById('pause')
+  function syncPauseBtn() {
+    pauseBtn.setAttribute('aria-pressed', String(paused))
+    pauseBtn.textContent = paused ? 'Play animations' : 'Pause animations'
+  }
+  pauseBtn.addEventListener('click', () => {
+    paused = !paused
+    for (const t of thumbs) paused ? freeze(t) : setThumb(t, 'play')
+    syncPauseBtn()
+    live.textContent = paused ? 'Animations paused' : 'Animations playing'
+  })
 
   function makeCard(w) {
     const cmd = `/wallpaper install ${w.id}`
     const thumb = el('div', { className: 'thumb' })
     thumb.style.setProperty('--thumb', w.anchors['surface-1'])
-    if (reduced.matches) {
-      // Motion is baked into the SVG, so under reduced motion previews load only on request.
-      const play = el('button', { type: 'button', className: 'btn play', textContent: 'Play preview' })
-      play.setAttribute('aria-label', `Play animated preview of ${w.title}`)
-      play.addEventListener('click', () => { mountImg(thumb, w); play.remove() })
-      thumb.append(play)
-    } else {
-      mountImg(thumb, w)
-    }
+    const t = { w, node: thumb, mode: 'idle' }
+    thumbs.add(t)
+    setThumb(t, paused ? 'idle' : 'play')
 
     const copy = el('button', { type: 'button', className: 'btn copy', textContent: 'Copy install command' })
     copy.setAttribute('aria-label', `Copy install command for ${w.title}`)
     let timer
     copy.addEventListener('click', async () => {
       const ok = await copyText(cmd)
-      copy.textContent = ok ? 'Copied ✓' : 'Press Ctrl+C: ' + cmd
+      copy.textContent = ok ? 'Copied ✓' : cmd
       copy.classList.toggle('done', ok)
       live.textContent = ok ? `Copied ${cmd}` : ''
       clearTimeout(timer)
@@ -120,6 +158,7 @@
       return
     }
     for (const w of catalog.wallpapers) cards.set(w.id, makeCard(w))
+    syncPauseBtn()
     grid.setAttribute('aria-busy', 'false')
     if (!cards.size) { grid.replaceChildren(el('p', { className: 'status', textContent: 'No wallpapers yet.' })); return }
     grid.replaceChildren(...cards.values())

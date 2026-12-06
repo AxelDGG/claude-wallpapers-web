@@ -1,8 +1,8 @@
 {
   "id": "cumulo",
   "group": "mushoku",
-  "title": "Cúmulo",
-  "blurb": "Un cúmulo gigante sobre la colina, los personajes a la derecha; se mueven las nubes, las estelas, la luz y el pasto, y pasan pájaros.",
+  "title": "Cumulus",
+  "blurb": "A giant cumulus over the hill, the characters on the right; clouds, contrails, light and grass move, and birds fly by.",
   "window": "light",
   "glass": {
     "blur": 18,

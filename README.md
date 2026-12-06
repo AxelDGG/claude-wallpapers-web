@@ -4,6 +4,17 @@ Gallery and catalog of animated SVG wallpapers for [`claude-wallpapers`](https:/
 
 The site is fully static: `scripts/build.mjs` validates every scene and writes `public/` (a `catalog.json`, the SVG files and the gallery page). No dependencies besides Node 22+.
 
+## Installing the plugin
+
+Needs a recent version of Claude Code. Either use the marketplace:
+
+```
+/plugin marketplace add AxelDGG/claude-wallpapers
+/plugin install wallpapers-for-claude@wallpapers-for-claude
+```
+
+or clone the repo and set `CLAUDE_CODE_PLUGIN_DIRS` to the cloned folder. Then run `/wallpaper install <id>` or use the panel's Gallery tab.
+
 ## Layout
 
 ```
@@ -18,7 +29,7 @@ public/                     build output (git-ignored)
 
 ## Adding a wallpaper
 
-1. Create `wallpapers/<id>/` — the id is lowercase letters, digits and dashes (`^[a-z0-9-]+$`) and must equal the folder name.
+1. Create `wallpapers/<id>/` — the id is lowercase letters, digits and dashes (no leading/trailing dash, max 64 chars) and must equal the folder name; ids that collide with page elements (`install`, `gallery`, `grid`, `count`, `chips`, `status`) are reserved.
 2. Put the scene in `scene.svg` and describe it in `meta.json`:
 
 ```json
@@ -38,7 +49,7 @@ public/                     build output (git-ignored)
 ```
 
    `group` must exist in `groups.json`; `window` is `"light"` or `"dark"`.
-3. Scene rules: starts with `<svg`; at most 120,000 characters; none of `<?`, `href`, `data:`, `<image`, `foreignObject` or a backslash; and the colors must pass `makeColors` from `tools/make-colors.js` (no problem starting with "Desktop won't paint"). Check colors alone with `node tools/checkcolors.mjs wallpapers/<id>/meta.json`.
+3. Scene rules (as strict as the plugin and the engine's Backdrop checks): starts with `<svg` and ends with `</svg>`; at most 120,000 characters; none of `<?`, `href`, `data:`, `<image`, `foreignObject`, `<script`, `on*=` attributes, DOCTYPE/CDATA, `feImage`, `@import`, `@font-face` or a backslash (case-insensitive); `url()` only as `#fragment`; only the five named character references; no control characters; every attribute quoted with a value free of `<`/`>`; nothing but text inside `<style>`. Meta colors (`anchors`, `roles`, `glass.tint`) must be `#hex` and `glass.blur`/`opacity` numbers. The colors must pass `makeColors` from `tools/make-colors.js` (no problem starting with "Desktop won't paint"). Check colors alone with `node tools/checkcolors.mjs wallpapers/<id>/meta.json`.
 4. Run `npm run build` (or `node scripts/build.mjs`). Any invalid scene is reported with its folder and reasons, and the build exits with code 1.
 
 ## Local preview
@@ -52,7 +63,7 @@ npm run preview      # http://localhost:8080
 
 ## Deploy on Vercel
 
-Import the repository in Vercel. `vercel.json` already sets the build command (`node scripts/build.mjs`) and output directory (`public`), so no framework preset is needed. `/catalog.json` is served with `max-age=300`, `/wallpapers/*` with a long cache, both with `Access-Control-Allow-Origin: *`.
+Import the repository in Vercel. `vercel.json` already sets the build command (`node scripts/build.mjs`) and output directory (`public`), so no framework preset is needed. `/catalog.json` is served with `max-age=300`, `/wallpapers/*` with a long cache, both with `Access-Control-Allow-Origin: *`. SVGs also get `Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'`, and everything gets `X-Content-Type-Options: nosniff`.
 
 ## Catalog format
 

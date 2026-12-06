@@ -1,7 +1,17 @@
 // Imports the animated SVG wallpapers from an installed "paisajes" mod into wallpapers/.
 //
-// Usage: node scripts/import-from-mod.mjs <modDir>
-//   e.g. node scripts/import-from-mod.mjs C:\Users\you\.claude\mods\paisajes-anime
+// Usage:
+//   node scripts/import-from-mod.mjs <modDir> [--sky <file>] [--keep-text]
+//
+//   <modDir>     the installed mod folder (required), e.g. the paisajes-anime mod
+//   --sky <file> source of the "sky" example scene: a file exporting EJEMPLO (template
+//                literal, e.g. the old claude-wallpapers hooks/scenes/ejemplo.ts) or SKY
+//                (string literal or template literal). Optional; defaults to
+//                <modDir>/hooks/scenes/sky.ts.
+//   --keep-text  keep the existing title and blurb of each wallpapers/<id>/meta.json
+//                (e.g. the English translations) instead of taking them from the mod.
+//                Without it, a re-import OVERWRITES all titles and blurbs with the
+//                mod's original Spanish texts. Group labels always come from this script.
 //
 // Reads (never writes to <modDir>):
 //   hooks/lote.ts                 LOTE array (JSON with "svg": S_IDENT references)
@@ -9,8 +19,7 @@
 //   hooks/scenes/cumulo.ts        export const CUMULO = "<json string>"
 //   hooks/scenes/frieren.ts       export const FRIEREN = "<json string>"
 //   hooks/register.tsx            PROPIAS array (metadata of cumulo + frieren)
-// Plus the original "sky" example from the old claude-wallpapers repo (ejemplo.ts),
-// with its metadata hard-coded below.
+// The "sky" metadata is hard-coded below.
 //
 // Writes wallpapers/<id>/scene.svg + meta.json and groups.json. Re-runnable: overwrites.
 // Scenes failing validation are skipped and reported; exit code 1 if any failed.
@@ -18,17 +27,14 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { execFileSync } from 'node:child_process'
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const WALL_DIR = path.join(REPO, 'wallpapers')
-const OLD_REPO = 'C:/Users/axeld/Documents/GitHub/claude-wallpapers'
-const EJEMPLO_PATH = path.join(OLD_REPO, 'hooks/scenes/ejemplo.ts')
 
 const GROUPS = [
   { id: 'originals', label: 'Originals' },
   { id: 'shadow', label: 'Shadow Garden' },
-  { id: 'boticaria', label: 'Diarios de la boticaria' },
+  { id: 'boticaria', label: 'The Apothecary Diaries' },
   { id: 'rezero', label: 'Re:Zero' },
   { id: 'frieren', label: 'Frieren' },
   { id: 'konosuba', label: 'Konosuba' },
@@ -45,10 +51,29 @@ const die = msg => {
   process.exit(2)
 }
 
-const modDir = process.argv[2]
-if (!modDir) die('usage: node scripts/import-from-mod.mjs <modDir>')
+const USAGE = 'usage: node scripts/import-from-mod.mjs <modDir> [--sky <file>]'
+const args = process.argv.slice(2)
+let modDir = null
+let skyFile = null
+let keepText = false
+for (let i = 0; i < args.length; i++) {
+  const a = args[i]
+  if (a === '--keep-text') {
+    keepText = true
+  } else if (a === '--sky') {
+    skyFile = args[++i]
+    if (!skyFile) die(`--sky needs a file path\n${USAGE}`)
+  } else if (a.startsWith('--')) {
+    die(`unknown option ${a}\n${USAGE}`)
+  } else if (modDir === null) {
+    modDir = a
+  } else {
+    die(`unexpected argument ${a}\n${USAGE}`)
+  }
+}
+if (!modDir) die(`missing <modDir>\n${USAGE}`)
 const MOD = path.resolve(modDir)
-if (!fs.existsSync(path.join(MOD, 'hooks', 'lote.ts'))) die(`no hooks/lote.ts under ${MOD}`)
+if (!fs.existsSync(path.join(MOD, 'hooks', 'lote.ts'))) die(`no hooks/lote.ts under ${MOD}\n${USAGE}`)
 
 const read = p => fs.readFileSync(p, 'utf8')
 
@@ -108,40 +133,26 @@ function propiasEntries() {
 }
 
 // ---- sky (example scene) ----------------------------------------------------
+// Reads the sky SVG from --sky <file> (EJEMPLO template or SKY string), else from
+// <modDir>/hooks/scenes/sky.ts (SKY string).
 function skySvg() {
-  const candidates = []
-  if (fs.existsSync(EJEMPLO_PATH)) {
-    const m = read(EJEMPLO_PATH).match(/export const EJEMPLO = `([\s\S]*?)`/)
-    if (m) return m[1].replace(/\\`/g, '`').replace(/\\\$/g, '$').replace(/\\\\/g, '\\')
-    candidates.push(`${EJEMPLO_PATH} (no EJEMPLO template found)`)
-  } else candidates.push(`${EJEMPLO_PATH} (missing)`)
+  const file = skyFile ? path.resolve(skyFile) : path.join(MOD, 'hooks', 'scenes', 'sky.ts')
+  if (!fs.existsSync(file)) die(`sky scene file not found: ${file}\n${USAGE}`)
+  const text = read(file)
 
-  const skyTs = path.join(MOD, 'hooks', 'scenes', 'sky.ts')
-  if (fs.existsSync(skyTs)) {
-    const v = stringExports(read(skyTs)).get('SKY')
-    if (v) return v
-    candidates.push(`${skyTs} (no SKY export)`)
-  } else candidates.push(`${skyTs} (missing)`)
+  const tpl = text.match(/export const (?:EJEMPLO|SKY) = `([\s\S]*?)`/)
+  if (tpl) return tpl[1].replace(/\\`/g, '`').replace(/\\\$/g, '$').replace(/\\\\/g, '\\')
 
-  try {
-    const src = execFileSync('git', ['-C', OLD_REPO, 'show', 'main:hooks/scenes/ejemplo.ts'], {
-      encoding: 'utf8',
-      stdio: ['ignore', 'pipe', 'ignore'],
-    })
-    const m = src.match(/export const EJEMPLO = `([\s\S]*?)`/)
-    if (m) return m[1]
-    candidates.push('git main:hooks/scenes/ejemplo.ts (no EJEMPLO template found)')
-  } catch {
-    candidates.push('git main:hooks/scenes/ejemplo.ts (git show failed)')
-  }
-  die(`sky scene source not found: ${candidates.join('; ')}`)
+  const v = stringExports(text).get('SKY') ?? stringExports(text).get('EJEMPLO')
+  if (v !== undefined) return v
+  die(`no EJEMPLO or SKY export in ${file}\n${USAGE}`)
 }
 
 const SKY_META = {
   id: 'sky',
   group: 'originals',
   title: 'Sky',
-  blurb: 'Un cielo claro sobre colinas verdes; las nubes cruzan despacio, el sol respira y el pasto se mece.',
+  blurb: 'A clear sky over green hills; clouds drift slowly, the sun breathes and the grass sways.',
   window: 'light',
   glass: { blur: 18, tint: '#eaf2fc', opacity: 0.5 },
   anchors: {
@@ -218,11 +229,19 @@ for (const s of sources) {
   }
   const dir = path.join(WALL_DIR, s.id)
   fs.mkdirSync(dir, { recursive: true })
+  // --keep-text: reuse the title/blurb already in meta.json, if there is one.
+  let { title, blurb } = s
+  const metaPath = path.join(dir, 'meta.json')
+  if (keepText && fs.existsSync(metaPath)) {
+    const old = JSON.parse(read(metaPath))
+    if (typeof old.title === 'string' && old.title) title = old.title
+    if (typeof old.blurb === 'string' && old.blurb) blurb = old.blurb
+  }
   const meta = {
     id: s.id,
     group: s.group,
-    title: s.title,
-    blurb: s.blurb,
+    title,
+    blurb,
     window: s.window,
     glass: s.glass,
     anchors: s.anchors,

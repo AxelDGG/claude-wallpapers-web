@@ -1,8 +1,8 @@
 {
   "id": "shadow-13",
   "group": "shadow",
-  "title": "Beta bajo la luna",
-  "blurb": "La espadachina de pelo blanco a la derecha ante la luna llena; el halo lunar respira, titilan las estrellas, pasan nubes de bruma y la ciudad se desplaza con sus ventanas encendidas.",
+  "title": "Beta Under the Moon",
+  "blurb": "The white-haired swordswoman on the right before the full moon; the moon halo breathes, stars twinkle, mist clouds pass and the city shifts with its lit windows.",
   "window": "dark",
   "glass": {
     "blur": 20,

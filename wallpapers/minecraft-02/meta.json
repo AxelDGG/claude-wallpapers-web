@@ -1,8 +1,8 @@
 {
   "id": "minecraft-02",
   "group": "minecraft",
-  "title": "Bosque de abedules",
-  "blurb": "Alex y Steve descansan a la derecha en un bosque de abedules; la abeja revolotea, pasan abejitas, los destellos titilan, rayos de luz respiran y caen hojitas cuadradas.",
+  "title": "Birch Forest",
+  "blurb": "Alex and Steve rest on the right in a birch forest; the bee flutters, little bees pass by, sparkles twinkle, light rays breathe and tiny square leaves fall.",
   "window": "light",
   "glass": {
     "blur": 18,
