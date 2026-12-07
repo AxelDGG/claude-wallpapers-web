@@ -5,7 +5,6 @@
   const count = document.getElementById('count')
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
   let catalog = null
-  let active = 'all'
   const cards = new Map()
 
   const el = (tag, props = {}, ...kids) => {
@@ -114,35 +113,90 @@
   live.setAttribute('role', 'status')
   document.body.append(live)
 
+  // ---- search + filters ----
+  const $ = (id) => document.getElementById(id)
+  const qIn = $('q'), qClear = $('q-clear'), sortSel = $('sort'), filtersEl = $('filters'), toggle = $('filters-toggle'), badge = $('filters-badge'), empty = $('empty')
+  const state = { q: '', group: 'all', tone: 'all', sort: 'group' }
+  const norm = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  const hay = new Map()
+  let order = []
+
   function renderChips() {
     const defs = [{ id: 'all', label: 'All' }, ...catalog.groups]
     chips.replaceChildren(...defs.map((g) => {
       const n = g.id === 'all' ? catalog.wallpapers.length : catalog.wallpapers.filter((w) => w.group === g.id).length
       const b = el('button', { type: 'button', className: 'chip', textContent: `${g.label} · ${n}` })
       b.dataset.group = g.id
-      b.setAttribute('aria-pressed', String(g.id === active))
-      b.addEventListener('click', () => { active = g.id; applyFilter() })
+      b.addEventListener('click', () => { state.group = g.id; applyFilter() })
       return b
     }))
   }
 
+  function readURL() {
+    const p = new URLSearchParams(location.search)
+    state.q = (p.get('q') || '').slice(0, 100)
+    state.group = catalog.groups.some((g) => g.id === p.get('group')) ? p.get('group') : 'all'
+    state.tone = ['light', 'dark'].includes(p.get('tone')) ? p.get('tone') : 'all'
+    state.sort = p.get('sort') === 'title' ? 'title' : 'group'
+  }
+
+  function writeURL() {
+    const p = new URLSearchParams()
+    if (state.q.trim()) p.set('q', state.q.trim())
+    if (state.group !== 'all') p.set('group', state.group)
+    if (state.tone !== 'all') p.set('tone', state.tone)
+    if (state.sort !== 'group') p.set('sort', state.sort)
+    const qs = p.toString()
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash)
+  }
+
+  const isFiltered = () => state.q.trim() || state.group !== 'all' || state.tone !== 'all'
+
   function applyFilter() {
+    const terms = norm(state.q).split(/\s+/).filter(Boolean)
     let shown = 0
-    for (const [, card] of cards) {
-      const on = active === 'all' || card.dataset.group === active
+    for (const [id, card] of cards) {
+      const w = card._w
+      const on = (state.group === 'all' || w.group === state.group) && (state.tone === 'all' || w.window === state.tone) && terms.every((t) => hay.get(id).includes(t))
       card.hidden = !on
       if (on) shown++
     }
-    for (const b of chips.children) b.setAttribute('aria-pressed', String(b.dataset.group === active))
-    count.textContent = `${shown} wallpaper${shown === 1 ? '' : 's'}`
+    const want = state.sort === 'title'
+      ? [...order].sort((a, b) => norm(cards.get(a)._w.title).localeCompare(norm(cards.get(b)._w.title)))
+      : order
+    if (grid.firstElementChild?.id !== want[0] || [...grid.children].some((c, i) => c.id !== want[i])) grid.append(...want.map((id) => cards.get(id)))
+    for (const b of chips.children) b.setAttribute('aria-pressed', String(b.dataset.group === state.group))
+    qIn.value !== state.q && (qIn.value = state.q)
+    qClear.hidden = !state.q
+    sortSel.value = state.sort
+    document.querySelector(`input[name="tone"][value="${state.tone}"]`).checked = true
+    const total = cards.size
+    count.textContent = shown === total ? `${total} wallpaper${total === 1 ? '' : 's'}` : `${shown} of ${total} wallpapers`
+    empty.hidden = shown !== 0
+    grid.hidden = shown === 0
+    const n = (state.group !== 'all') + (state.tone !== 'all') + (state.sort !== 'group')
+    badge.hidden = !n
+    badge.textContent = n
+    writeURL()
   }
+
+  function clearFilters() { Object.assign(state, { q: '', group: 'all', tone: 'all', sort: 'group' }); applyFilter() }
+
+  let deb
+  qIn.addEventListener('input', () => { clearTimeout(deb); deb = setTimeout(() => { state.q = qIn.value; applyFilter() }, 150) })
+  qIn.addEventListener('keydown', (e) => { if (e.key === 'Escape' && qIn.value) { qIn.value = ''; state.q = ''; applyFilter() } })
+  qClear.addEventListener('click', () => { qIn.value = ''; state.q = ''; applyFilter(); qIn.focus() })
+  sortSel.addEventListener('change', () => { state.sort = sortSel.value; applyFilter() })
+  document.querySelectorAll('input[name="tone"]').forEach((r) => r.addEventListener('change', () => { state.tone = r.value; applyFilter() }))
+  $('empty-clear').addEventListener('click', () => { clearFilters(); qIn.focus() })
+  toggle.addEventListener('click', () => { const o = filtersEl.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(o)) })
 
   function highlight() {
     const id = decodeURIComponent(location.hash.slice(1))
     document.querySelectorAll('.card.target').forEach((c) => c.classList.remove('target'))
     const card = id && cards.get(id)
     if (!card) return
-    if (card.hidden) { active = 'all'; applyFilter() }
+    if (card.hidden) clearFilters()
     card.classList.add('target')
     card.scrollIntoView({ block: 'center', behavior: reduced.matches ? 'auto' : 'smooth' })
   }
@@ -157,12 +211,21 @@
       grid.replaceChildren(el('p', { className: 'status', textContent: 'Could not load the wallpaper catalog. Please try again later.' }))
       return
     }
-    for (const w of catalog.wallpapers) cards.set(w.id, makeCard(w))
+    const gl = new Map(catalog.groups.map((g) => [g.id, g.label]))
+    for (const w of catalog.wallpapers) {
+      const c = makeCard(w)
+      c._w = w
+      cards.set(w.id, c)
+      hay.set(w.id, norm([w.title, w.blurb, w.id, gl.get(w.group) || w.group].join(' ')))
+    }
+    order = catalog.wallpapers.map((w) => w.id)
     syncPauseBtn()
     grid.setAttribute('aria-busy', 'false')
     if (!cards.size) { grid.replaceChildren(el('p', { className: 'status', textContent: 'No wallpapers yet.' })); return }
     grid.replaceChildren(...cards.values())
     renderChips()
+    readURL()
+    if (state.group !== 'all' || state.tone !== 'all' || state.sort !== 'group') { filtersEl.classList.add('open'); toggle.setAttribute('aria-expanded', 'true') }
     applyFilter()
     highlight()
     window.addEventListener('hashchange', highlight)
