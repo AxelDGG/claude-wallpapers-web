@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1135",
+  "group": "jujutsu-kaisen",
+  "title": "Inverted Spear",
+  "blurb": "Toji's chained blade hanging in the right strip on black; it sways gently and pale motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#000000",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000000",
+    "surface-1": "#070707",
+    "surface-2": "#111111",
+    "surface-3": "#161616",
+    "text-primary": "#eaeaea",
+    "text-secondary": "#bfbfbf",
+    "text-muted": "#848484"
+  },
+  "roles": {
+    "accent": "#a1a3a4",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

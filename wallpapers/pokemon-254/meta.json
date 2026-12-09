@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-254",
+  "group": "pokemon",
+  "title": "Psyduck Afloat",
+  "blurb": "A pixel-art Psyduck in a green swim ring on the right of a blue pool; it bobs and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#5e97d5",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d2dbe6",
+    "surface-1": "#dbe5f0",
+    "surface-2": "#e2ecf7",
+    "surface-3": "#e2ecf7",
+    "text-primary": "#0e161f",
+    "text-secondary": "#1a2a3b",
+    "text-muted": "#273f59"
+  },
+  "roles": {
+    "accent": "#341f02",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

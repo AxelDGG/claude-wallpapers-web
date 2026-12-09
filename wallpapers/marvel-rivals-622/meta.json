@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-622",
+  "group": "marvel-rivals",
+  "title": "Black Cat and White Fox",
+  "blurb": "Black Cat on the left and White Fox on the right in a swirl of violet and teal, the stolen lock gone from between them; sparks drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#5f5f73",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#2b2b34",
+    "surface-1": "#31313a",
+    "surface-2": "#3a3a42",
+    "surface-3": "#3e3e46",
+    "text-primary": "#f2f2f4",
+    "text-secondary": "#d7d7dc",
+    "text-muted": "#b2b2bc"
+  },
+  "roles": {
+    "accent": "#ad9289",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-160",
+  "group": "pokemon",
+  "title": "Mewtwo in the Rings",
+  "blurb": "A glowing line-art Mewtwo leaps on the right over dark psychic rings; it floats and violet motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#17101e",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0a070d",
+    "surface-1": "#110e14",
+    "surface-2": "#1b181e",
+    "surface-3": "#201d23",
+    "text-primary": "#ecebec",
+    "text-secondary": "#c5c3c6",
+    "text-muted": "#8f8c92"
+  },
+  "roles": {
+    "accent": "#af66bb",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-624",
+  "group": "marvel-rivals",
+  "title": "Marvel Rivals Roster",
+  "blurb": "The whole Marvel Rivals roster bursts in from the left, the logo resting on the right; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#dbe6db",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e7e8e7",
+    "surface-1": "#f1f2f1",
+    "surface-2": "#f8faf8",
+    "surface-3": "#f8faf8",
+    "text-primary": "#202220",
+    "text-secondary": "#3d403d",
+    "text-muted": "#5b605b"
+  },
+  "roles": {
+    "accent": "#634934",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

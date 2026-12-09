@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-013",
+  "group": "pokemon",
+  "title": "Gengar Shadow",
+  "blurb": "A towering ink-wash Gengar looms behind its trainer on the right of a white page; motes drift and it floats.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#fefefe",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ececec",
+    "surface-1": "#f7f7f7",
+    "surface-2": "#fefefe",
+    "surface-3": "#fefefe",
+    "text-primary": "#262626",
+    "text-secondary": "#474747",
+    "text-muted": "#6a6a6a"
+  },
+  "roles": {
+    "accent": "#363435",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1170",
+  "group": "jujutsu-kaisen",
+  "title": "Todo and Yuji",
+  "blurb": "Todo and Yuji in rough manga ink, grappling in the right strip on white paper; they float gently.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ffffff",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ededed",
+    "surface-1": "#f7f7f7",
+    "surface-2": "#ffffff",
+    "surface-3": "#ffffff",
+    "text-primary": "#262626",
+    "text-secondary": "#474747",
+    "text-muted": "#6b6b6b"
+  },
+  "roles": {
+    "accent": "#343535",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

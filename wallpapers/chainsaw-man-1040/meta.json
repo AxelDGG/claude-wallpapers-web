@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1040",
+  "group": "chainsaw-man",
+  "title": "Devil Hunters, Pixel Art",
+  "blurb": "Pixel-art devil hunters: the wolf devil crew on the left, the car crew on the right, on flat grey; they bob gently.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#bebdbe",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e2e2e2",
+    "surface-1": "#ecebec",
+    "surface-2": "#f3f3f3",
+    "surface-3": "#f3f3f3",
+    "text-primary": "#1c1c1c",
+    "text-secondary": "#353435",
+    "text-muted": "#4f4f4f"
+  },
+  "roles": {
+    "accent": "#6d3c3a",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

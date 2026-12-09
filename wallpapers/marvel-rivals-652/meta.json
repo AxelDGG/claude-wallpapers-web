@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-652",
+  "group": "marvel-rivals",
+  "title": "Hellfire Gala Black Widow",
+  "blurb": "Black Widow in her jeweled gala mask on the right, her name on the left over white and gold.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e3b654",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e8e0d0",
+    "surface-1": "#f2ead9",
+    "surface-2": "#f9f1e0",
+    "surface-3": "#f9f1e0",
+    "text-primary": "#221b0c",
+    "text-secondary": "#3f3217",
+    "text-muted": "#5f4c23"
+  },
+  "roles": {
+    "accent": "#835f16",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

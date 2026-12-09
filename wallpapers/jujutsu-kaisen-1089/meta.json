@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1089",
+  "group": "jujutsu-kaisen",
+  "title": "Manga Eyes",
+  "blurb": "A collage of manga eye panels stacked in the side strips over grey halftone; the panels stay still while motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e2e2e2",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e8e8e8",
+    "surface-1": "#f2f2f2",
+    "surface-2": "#f9f9f9",
+    "surface-3": "#f9f9f9",
+    "text-primary": "#212121",
+    "text-secondary": "#3f3f3f",
+    "text-muted": "#5e5e5e"
+  },
+  "roles": {
+    "accent": "#3d3d3e",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

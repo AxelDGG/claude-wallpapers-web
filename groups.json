@@ -26,5 +26,29 @@
   {
     "id": "minecraft",
     "label": "Minecraft"
+  },
+  {
+    "id": "pokemon",
+    "label": "Pokémon"
+  },
+  {
+    "id": "one-piece",
+    "label": "One Piece"
+  },
+  {
+    "id": "snoopy",
+    "label": "Snoopy"
+  },
+  {
+    "id": "marvel-rivals",
+    "label": "Marvel Rivals"
+  },
+  {
+    "id": "chainsaw-man",
+    "label": "Chainsaw Man"
+  },
+  {
+    "id": "jujutsu-kaisen",
+    "label": "Jujutsu Kaisen"
   }
 ]

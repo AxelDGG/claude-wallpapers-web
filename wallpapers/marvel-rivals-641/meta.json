@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-641",
+  "group": "marvel-rivals",
+  "title": "Vanguard Deadpool",
+  "blurb": "Deadpool hugs a unicorn plush on the right, his title on the left over red and white slashes; he floats gently.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#db4d50",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e7cfcf",
+    "surface-1": "#f1d8d8",
+    "surface-2": "#f8dedf",
+    "surface-3": "#f8dedf",
+    "text-primary": "#200b0c",
+    "text-secondary": "#3d1516",
+    "text-muted": "#5b2021"
+  },
+  "roles": {
+    "accent": "#782020",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

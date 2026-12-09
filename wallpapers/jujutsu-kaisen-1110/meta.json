@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1110",
+  "group": "jujutsu-kaisen",
+  "title": "Black Flash",
+  "blurb": "Nanami on the left and Yuji on the right under BLACK FLASH in ink on parchment; ink motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#62665f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#2c2d2a",
+    "surface-1": "#323431",
+    "surface-2": "#3a3c39",
+    "surface-3": "#3f403d",
+    "text-primary": "#f2f2f2",
+    "text-secondary": "#d7d8d7",
+    "text-muted": "#b3b5b2"
+  },
+  "roles": {
+    "accent": "#e0d8c6",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

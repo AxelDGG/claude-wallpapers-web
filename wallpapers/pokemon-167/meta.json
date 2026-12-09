@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-167",
+  "group": "pokemon",
+  "title": "Mewtwo, Eyes Closed",
+  "blurb": "A close-up of a calm Mewtwo with closed eyes on the right, against soft light and floating rocks; it floats gently.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#6a5653",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#2f2625",
+    "surface-1": "#352d2b",
+    "surface-2": "#3e3534",
+    "surface-3": "#423a38",
+    "text-primary": "#f3f1f1",
+    "text-secondary": "#d9d4d4",
+    "text-muted": "#b7adac"
+  },
+  "roles": {
+    "accent": "#d48c86",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

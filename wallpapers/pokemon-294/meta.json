@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-294",
+  "group": "pokemon",
+  "title": "Little Vaporeon",
+  "blurb": "A tiny Vaporeon curls up in the bottom-right corner of a soft blue gradient sky; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#85aae4",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d8dee8",
+    "surface-1": "#e2e8f2",
+    "surface-2": "#e9effa",
+    "surface-3": "#e9effa",
+    "text-primary": "#131922",
+    "text-secondary": "#252f3f",
+    "text-muted": "#37475f"
+  },
+  "roles": {
+    "accent": "#27416b",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

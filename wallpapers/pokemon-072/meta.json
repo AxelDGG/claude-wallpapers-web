@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-072",
+  "group": "pokemon",
+  "title": "Bulbasaur and Apple",
+  "blurb": "Bulbasaur noses an apple on the right of warm parchment, the Windows logo on the left; motes drift and it floats.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#f1d8ac",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#eae6df",
+    "surface-1": "#f4f0e8",
+    "surface-2": "#fcf7f0",
+    "surface-3": "#fcf7f0",
+    "text-primary": "#242019",
+    "text-secondary": "#433c30",
+    "text-muted": "#655a48"
+  },
+  "roles": {
+    "accent": "#65231a",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

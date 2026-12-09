@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-313",
+  "group": "pokemon",
+  "title": "Totodile Chomp",
+  "blurb": "Totodile bursts out with its jaws wide open on the right of a mint backdrop; it floats and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#70f5ce",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d5ebe4",
+    "surface-1": "#def5ee",
+    "surface-2": "#e5fdf6",
+    "surface-3": "#e5fdf6",
+    "text-primary": "#10241e",
+    "text-secondary": "#1f4439",
+    "text-muted": "#2f6656"
+  },
+  "roles": {
+    "accent": "#246f5a",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

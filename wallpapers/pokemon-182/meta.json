@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-182",
+  "group": "pokemon",
+  "title": "Red's Team",
+  "blurb": "Red's team, Snorlax, Venusaur, Blastoise and Lapras, on the left and Charizard spreading its wings on the right; they float and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#fefefe",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ececec",
+    "surface-1": "#f7f7f7",
+    "surface-2": "#fefefe",
+    "surface-3": "#fefefe",
+    "text-primary": "#262626",
+    "text-secondary": "#474747",
+    "text-muted": "#6a6a6a"
+  },
+  "roles": {
+    "accent": "#07441c",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1177",
+  "group": "jujutsu-kaisen",
+  "title": "Choso and Yuji",
+  "blurb": "Choso on the left and Yuji on the right, both knocked back in a night fight with pink sparks; they float gently and sparks drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#292840",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#12121c",
+    "surface-1": "#191923",
+    "surface-2": "#23222c",
+    "surface-3": "#272731",
+    "text-primary": "#ededef",
+    "text-secondary": "#c9c9cf",
+    "text-muted": "#9897a3"
+  },
+  "roles": {
+    "accent": "#b97e98",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

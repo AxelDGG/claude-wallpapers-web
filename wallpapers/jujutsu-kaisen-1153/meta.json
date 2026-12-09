@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1153",
+  "group": "jujutsu-kaisen",
+  "title": "Gojo and Geto",
+  "blurb": "Young Gojo on the left and Geto on the right walking past green trees and school buildings; both float gently and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#505e35",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#242a17",
+    "surface-1": "#2a301e",
+    "surface-2": "#333928",
+    "surface-3": "#373d2c",
+    "text-primary": "#f0f2ee",
+    "text-secondary": "#d3d6cc",
+    "text-muted": "#aab19e"
+  },
+  "roles": {
+    "accent": "#a09883",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

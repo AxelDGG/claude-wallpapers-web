@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1162",
+  "group": "jujutsu-kaisen",
+  "title": "Maki",
+  "blurb": "Maki in her school uniform, blood on her face, standing in the right strip on slate grey; she floats gently and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#50544e",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#242523",
+    "surface-1": "#2a2c29",
+    "surface-2": "#333532",
+    "surface-3": "#373936",
+    "text-primary": "#f0f1f0",
+    "text-secondary": "#d3d4d2",
+    "text-muted": "#aaacaa"
+  },
+  "roles": {
+    "accent": "#aa968c",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

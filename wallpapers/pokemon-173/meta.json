@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-173",
+  "group": "pokemon",
+  "title": "Lucario Ready",
+  "blurb": "Lucario crouches in a battle stance on the right over a blue Smash-style backdrop; it floats and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#245897",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#102743",
+    "surface-1": "#172e49",
+    "surface-2": "#203651",
+    "surface-3": "#253a54",
+    "text-primary": "#edf1f6",
+    "text-secondary": "#c8d5e5",
+    "text-muted": "#95aecd"
+  },
+  "roles": {
+    "accent": "#698dbc",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

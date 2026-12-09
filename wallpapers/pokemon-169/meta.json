@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-169",
+  "group": "pokemon",
+  "title": "Mewtwo Aglow",
+  "blurb": "A fractal Mewtwo of white and blue light rises from glowing water on the right of a black sky; it floats and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#000202",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000000",
+    "surface-1": "#070808",
+    "surface-2": "#111212",
+    "surface-3": "#161717",
+    "text-primary": "#eaeaea",
+    "text-secondary": "#bfbfbf",
+    "text-muted": "#848585"
+  },
+  "roles": {
+    "accent": "#5f7499",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

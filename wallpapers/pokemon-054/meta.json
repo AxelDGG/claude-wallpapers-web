@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-054",
+  "group": "pokemon",
+  "title": "Kanto Evolutions",
+  "blurb": "Painted panels of the Bulbasaur line on the left, the Charmander and Squirtle lines stacked on the right, over black; motes drift and the panels float.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#000000",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000000",
+    "surface-1": "#070707",
+    "surface-2": "#111111",
+    "surface-3": "#161616",
+    "text-primary": "#eaeaea",
+    "text-secondary": "#bfbfbf",
+    "text-muted": "#848484"
+  },
+  "roles": {
+    "accent": "#ce8566",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

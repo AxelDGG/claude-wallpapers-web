@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-971",
+  "group": "marvel-rivals",
+  "title": "Duelist Spider-Man",
+  "blurb": "Spider-Man swings in from the right, his DUELIST SPIDER-MAN title on the left over red and white slashes.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#d04d55",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e5cfd0",
+    "surface-1": "#efd8d9",
+    "surface-2": "#f6dee0",
+    "surface-3": "#f6dee0",
+    "text-primary": "#1f0b0c",
+    "text-secondary": "#3a1517",
+    "text-muted": "#572023"
+  },
+  "roles": {
+    "accent": "#84302d",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

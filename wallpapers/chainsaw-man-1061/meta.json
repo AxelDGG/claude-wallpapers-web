@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1061",
+  "group": "chainsaw-man",
+  "title": "Kobeni",
+  "blurb": "Kobeni hugging her knees beside a knife, on the right against bright blue; motes drift and she bobs.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#0074fe",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#c2d5ec",
+    "surface-1": "#cadff7",
+    "surface-2": "#d1e5fe",
+    "surface-3": "#d1e5fe",
+    "text-primary": "#001126",
+    "text-secondary": "#002047",
+    "text-muted": "#00306a"
+  },
+  "roles": {
+    "accent": "#003f8b",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

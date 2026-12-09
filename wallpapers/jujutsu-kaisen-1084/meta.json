@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1084",
+  "group": "jujutsu-kaisen",
+  "title": "Gojo's Six Eyes",
+  "blurb": "Gojo's blue eyes framed on either side of the chat over embers and dark smoke; sparks drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#180c0e",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0a0506",
+    "surface-1": "#120c0d",
+    "surface-2": "#1b1617",
+    "surface-3": "#201b1c",
+    "text-primary": "#ecebeb",
+    "text-secondary": "#c5c2c2",
+    "text-muted": "#908a8b"
+  },
+  "roles": {
+    "accent": "#63a4bd",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

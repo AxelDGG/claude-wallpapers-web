@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-718",
+  "group": "marvel-rivals",
+  "title": "The Abyss Awakens",
+  "blurb": "Two Doctor Dooms face off, blue on the left and green on the right, while armies of Dooms clash above; sparks drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ae9f75",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dfddd6",
+    "surface-1": "#e9e6df",
+    "surface-2": "#f0ede6",
+    "surface-3": "#f0ede6",
+    "text-primary": "#1a1711",
+    "text-secondary": "#302c20",
+    "text-muted": "#494231"
+  },
+  "roles": {
+    "accent": "#3a3819",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

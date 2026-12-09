@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1131",
+  "group": "jujutsu-kaisen",
+  "title": "Toji",
+  "blurb": "Toji drawn in white line art on black, standing in the right strip with his blade raised; he floats gently and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#000000",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000000",
+    "surface-1": "#070707",
+    "surface-2": "#111111",
+    "surface-3": "#161616",
+    "text-primary": "#eaeaea",
+    "text-secondary": "#bfbfbf",
+    "text-muted": "#848484"
+  },
+  "roles": {
+    "accent": "#9fa0a1",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

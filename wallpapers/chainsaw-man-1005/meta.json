@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1005",
+  "group": "chainsaw-man",
+  "title": "Chainsaw Man",
+  "blurb": "Chainsaw Man on the right over an orange and lime splatter, the katakana title on the left; sparks drift and he floats.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#d99a3e",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e6dccc",
+    "surface-1": "#f0e5d5",
+    "surface-2": "#f8ecdc",
+    "surface-3": "#f8ecdc",
+    "text-primary": "#201709",
+    "text-secondary": "#3c2b11",
+    "text-muted": "#5b401a"
+  },
+  "roles": {
+    "accent": "#782d18",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

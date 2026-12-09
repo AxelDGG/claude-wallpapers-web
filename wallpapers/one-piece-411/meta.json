@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-411",
+  "group": "one-piece",
+  "title": "Chibi Monster Trio",
+  "blurb": "Chibi Sanji and Luffy stand on the left and Zoro grips his swords on the right on a pale grey wall; they bob gently and specks drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e0dbd8",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e7e7e6",
+    "surface-1": "#f1f1f0",
+    "surface-2": "#f9f8f7",
+    "surface-3": "#f9f8f7",
+    "text-primary": "#212020",
+    "text-secondary": "#3e3d3c",
+    "text-muted": "#5e5b5a"
+  },
+  "roles": {
+    "accent": "#4a0c23",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

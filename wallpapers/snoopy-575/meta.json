@@ -1,0 +1,28 @@
+{
+  "id": "snoopy-575",
+  "group": "snoopy",
+  "title": "More Hellos",
+  "blurb": "Charlie Brown's quote about goodbyes over Snoopy on the left and Charlie Brown with open arms on the right, sketched on kraft paper; they bob gently.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#8d7537",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dad6cb",
+    "surface-1": "#e3dfd4",
+    "surface-2": "#eae6db",
+    "surface-3": "#eae6db",
+    "text-primary": "#151108",
+    "text-secondary": "#27200f",
+    "text-muted": "#3b3117"
+  },
+  "roles": {
+    "accent": "#382e14",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

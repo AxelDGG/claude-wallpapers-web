@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-444",
+  "group": "one-piece",
+  "title": "Straw Hat Silhouettes",
+  "blurb": "The Straw Hat crew in dark silhouettes along a weathered red wall, Franky towering on the right under a faded Jolly Roger; embers drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#942c24",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#421310",
+    "surface-1": "#481a17",
+    "surface-2": "#4f2420",
+    "surface-3": "#532825",
+    "text-primary": "#f6eeed",
+    "text-secondary": "#e4cac8",
+    "text-muted": "#cb9995"
+  },
+  "roles": {
+    "accent": "#966764",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

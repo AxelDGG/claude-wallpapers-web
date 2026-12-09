@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-387",
+  "group": "pokemon",
+  "title": "Ditto Smile",
+  "blurb": "Ditto's simple face, two dot eyes and a wide smile, on the right of a pink field; it floats and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#eeb6fd",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#eae0ec",
+    "surface-1": "#f4eaf7",
+    "surface-2": "#fbf1fe",
+    "surface-3": "#fbf1fe",
+    "text-primary": "#231b25",
+    "text-secondary": "#423246",
+    "text-muted": "#634c6a"
+  },
+  "roles": {
+    "accent": "#6e3d4d",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

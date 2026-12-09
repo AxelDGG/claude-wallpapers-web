@@ -1,0 +1,28 @@
+{
+  "id": "snoopy-574",
+  "group": "snoopy",
+  "title": "Snoopy's Blank Sign",
+  "blurb": "Snoopy marches along a sunny path on the left with a blank sign over his shoulder, green hills and blue sky behind; he bobs and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#71caac",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d5e4df",
+    "surface-1": "#deeee8",
+    "surface-2": "#e5f5f0",
+    "surface-3": "#e5f5f0",
+    "text-primary": "#101e19",
+    "text-secondary": "#1f3830",
+    "text-muted": "#2f5448"
+  },
+  "roles": {
+    "accent": "#0c3238",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-451",
+  "group": "one-piece",
+  "title": "Wanted Posters",
+  "blurb": "Straw Hat wanted posters pinned edge to edge, Luffy's grin on the left and Franky and Sanji on the right; paper motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#c1ab98",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e2dfdb",
+    "surface-1": "#ece8e5",
+    "surface-2": "#f3efec",
+    "surface-3": "#f3efec",
+    "text-primary": "#1c1916",
+    "text-secondary": "#362f2a",
+    "text-muted": "#51473f"
+  },
+  "roles": {
+    "accent": "#665218",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

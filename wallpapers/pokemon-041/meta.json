@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-041",
+  "group": "pokemon",
+  "title": "Pikachu Hug",
+  "blurb": "A sleepy Pikachu hugs a Poké Ball on the right of a warm paper backdrop; motes drift and it floats gently.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#e3decf",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e8e7e5",
+    "surface-1": "#f2f1ee",
+    "surface-2": "#f9f9f6",
+    "surface-3": "#f9f9f6",
+    "text-primary": "#22211f",
+    "text-secondary": "#3f3e39",
+    "text-muted": "#5f5d56"
+  },
+  "roles": {
+    "accent": "#764031",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

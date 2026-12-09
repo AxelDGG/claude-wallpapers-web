@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-066",
+  "group": "pokemon",
+  "title": "Blooming Bulbasaur",
+  "blurb": "Bulbasaur crowned with peonies and daisies on the right over soft olive green; motes drift and it floats.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#c0c874",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e2e3d5",
+    "surface-1": "#eceddf",
+    "surface-2": "#f3f5e5",
+    "surface-3": "#f3f5e5",
+    "text-primary": "#1c1e11",
+    "text-secondary": "#353820",
+    "text-muted": "#505430"
+  },
+  "roles": {
+    "accent": "#8a3b22",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-985",
+  "group": "marvel-rivals",
+  "title": "Vanguard Peni Parker",
+  "blurb": "Peni Parker grins on the left under her title, her SP//dr mech towering on the right; she floats gently.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#cd534f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e4d0cf",
+    "surface-1": "#eed9d8",
+    "surface-2": "#f6e0df",
+    "surface-3": "#f6e0df",
+    "text-primary": "#1e0c0b",
+    "text-secondary": "#391716",
+    "text-muted": "#562221"
+  },
+  "roles": {
+    "accent": "#330c10",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

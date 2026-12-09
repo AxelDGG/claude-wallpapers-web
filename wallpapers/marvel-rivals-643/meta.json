@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-643",
+  "group": "marvel-rivals",
+  "title": "Strategist Gambit",
+  "blurb": "Gambit with a flurry of charged cards on the right, his STRATEGIST GAMBIT title on the left over pink slashes.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#d063af",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e5d3df",
+    "surface-1": "#efdce9",
+    "surface-2": "#f6e2f0",
+    "surface-3": "#f6e2f0",
+    "text-primary": "#1f0e1a",
+    "text-secondary": "#3a1b31",
+    "text-muted": "#572949"
+  },
+  "roles": {
+    "accent": "#4c1e2f",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

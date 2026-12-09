@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-467",
+  "group": "one-piece",
+  "title": "Law Draws Kikoku",
+  "blurb": "A close crop of Trafalgar Law in ink: his spotted hat and glare on the left, his long sword reaching right across a sea-blue field; motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#366883",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#182e3a",
+    "surface-1": "#1f3540",
+    "surface-2": "#283d48",
+    "surface-3": "#2d414c",
+    "text-primary": "#eef2f5",
+    "text-secondary": "#ccd9e0",
+    "text-muted": "#9eb6c3"
+  },
+  "roles": {
+    "accent": "#687998",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

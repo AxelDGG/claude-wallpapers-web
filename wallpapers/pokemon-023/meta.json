@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-023",
+  "group": "pokemon",
+  "title": "Eevee Prism",
+  "blurb": "A white Eevee runs into a prism on the left and splits into a rainbow of Eeveelutions on the right over a dark violet sky; motes drift and they float.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#1b1030",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0c0715",
+    "surface-1": "#130e1c",
+    "surface-2": "#1d1825",
+    "surface-3": "#221d2a",
+    "text-primary": "#ecebee",
+    "text-secondary": "#c6c3cb",
+    "text-muted": "#918c9b"
+  },
+  "roles": {
+    "accent": "#71aff4",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

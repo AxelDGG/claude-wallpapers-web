@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-283",
+  "group": "pokemon",
+  "title": "Gyarados Sprite",
+  "blurb": "The classic Game Boy Gyarados sprite with its shadow on the right of a periwinkle field; it floats and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#6976df",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d4d6e7",
+    "surface-1": "#dddff1",
+    "surface-2": "#e4e6f9",
+    "surface-3": "#e4e6f9",
+    "text-primary": "#0f1121",
+    "text-secondary": "#1d213e",
+    "text-muted": "#2c315d"
+  },
+  "roles": {
+    "accent": "#2c335f",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

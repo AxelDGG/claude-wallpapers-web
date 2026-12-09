@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-935",
+  "group": "marvel-rivals",
+  "title": "Gambit's Hand",
+  "blurb": "Gambit's hand fans a deck of X-Men cards on the right over pure black; it floats gently and sparks drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#000000",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000000",
+    "surface-1": "#070707",
+    "surface-2": "#111111",
+    "surface-3": "#161616",
+    "text-primary": "#eaeaea",
+    "text-secondary": "#bfbfbf",
+    "text-muted": "#848484"
+  },
+  "roles": {
+    "accent": "#bc837b",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-996",
+  "group": "chainsaw-man",
+  "title": "Chainsaw Devil",
+  "blurb": "Denji as the Chainsaw Devil in a storm of red and teal brushstrokes, framed so he stands on the right; embers drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#2d3331",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#141616",
+    "surface-1": "#1b1d1d",
+    "surface-2": "#242726",
+    "surface-3": "#292b2b",
+    "text-primary": "#eeeeee",
+    "text-secondary": "#cacccb",
+    "text-muted": "#9a9d9c"
+  },
+  "roles": {
+    "accent": "#d88180",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

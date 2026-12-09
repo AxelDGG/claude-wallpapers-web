@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-960",
+  "group": "marvel-rivals",
+  "title": "Black Panther Profile",
+  "blurb": "Black Panther in silver-lined profile on the right against dark geometric panels; he floats gently.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#141414",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#090909",
+    "surface-1": "#101010",
+    "surface-2": "#1a1a1a",
+    "surface-3": "#1f1f1f",
+    "text-primary": "#ececec",
+    "text-secondary": "#c4c4c4",
+    "text-muted": "#8e8e8e"
+  },
+  "roles": {
+    "accent": "#9f9fa0",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

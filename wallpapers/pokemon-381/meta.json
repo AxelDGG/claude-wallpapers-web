@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-381",
+  "group": "pokemon",
+  "title": "Mew",
+  "blurb": "Mew looks back over its shoulder on the right of a black sky, tail curling; it floats and pink motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#000000",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000000",
+    "surface-1": "#070707",
+    "surface-2": "#111111",
+    "surface-3": "#161616",
+    "text-primary": "#eaeaea",
+    "text-secondary": "#bfbfbf",
+    "text-muted": "#848484"
+  },
+  "roles": {
+    "accent": "#ccb8ce",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

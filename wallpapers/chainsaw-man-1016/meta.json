@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1016",
+  "group": "chainsaw-man",
+  "title": "Makima at Dusk",
+  "blurb": "Makima on the left under towering pink clouds, a bare tree on the right; motes drift and she sways.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#9c756d",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dcd6d4",
+    "surface-1": "#e6dfdd",
+    "surface-2": "#ede6e4",
+    "surface-3": "#ede6e4",
+    "text-primary": "#171110",
+    "text-secondary": "#2b201e",
+    "text-muted": "#41312d"
+  },
+  "roles": {
+    "accent": "#4c1919",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

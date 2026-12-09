@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-355",
+  "group": "pokemon",
+  "title": "Jigglypuff Balloon",
+  "blurb": "Two trainers drift away hanging from a balloon-like Jigglypuff on the right of a teal sky; they float and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#9cd8d6",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dce6e6",
+    "surface-1": "#e6f0f0",
+    "surface-2": "#edf7f7",
+    "surface-3": "#edf7f7",
+    "text-primary": "#172020",
+    "text-secondary": "#2b3c3b",
+    "text-muted": "#415a59"
+  },
+  "roles": {
+    "accent": "#4d2636",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

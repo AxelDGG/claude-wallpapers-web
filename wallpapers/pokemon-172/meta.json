@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-172",
+  "group": "pokemon",
+  "title": "Smash Heroes",
+  "blurb": "Two ink-drawn groups of Smash Bros. heroes on a red field, one on each side; they float and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#c23739",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#571819",
+    "surface-1": "#5c1f20",
+    "surface-2": "#632829",
+    "surface-3": "#662d2e",
+    "text-primary": "#faefef",
+    "text-secondary": "#efcdcd",
+    "text-muted": "#e19e9f"
+  },
+  "roles": {
+    "accent": "#d77c7e",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

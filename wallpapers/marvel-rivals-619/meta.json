@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-619",
+  "group": "marvel-rivals",
+  "title": "Night at the Museum Rooftops",
+  "blurb": "Rogue glows on the left over golden rooftops while a giant grinning face looms on the right; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#997d70",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dcd7d5",
+    "surface-1": "#e5e0de",
+    "surface-2": "#ece7e5",
+    "surface-3": "#ece7e5",
+    "text-primary": "#161210",
+    "text-secondary": "#2a231f",
+    "text-muted": "#40342f"
+  },
+  "roles": {
+    "accent": "#5d4227",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

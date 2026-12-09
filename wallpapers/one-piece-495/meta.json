@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-495",
+  "group": "one-piece",
+  "title": "The Straw Hat Promise",
+  "blurb": "Shanks, larger on the right, sets his straw hat on young Luffy's head at the left over grunge amber; Shanks breathes gently and embers drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#bc6116",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e1d2c6",
+    "surface-1": "#ebdbce",
+    "surface-2": "#f2e2d5",
+    "surface-3": "#f2e2d5",
+    "text-primary": "#1c0e03",
+    "text-secondary": "#341b06",
+    "text-muted": "#4e2809"
+  },
+  "roles": {
+    "accent": "#5d0601",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1093",
+  "group": "jujutsu-kaisen",
+  "title": "Sukuna's Window",
+  "blurb": "A stained-glass Sukuna window and the series logo on the right, a line of vertical text on the left, all on deep red; the window floats.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#961620",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#43090e",
+    "surface-1": "#491115",
+    "surface-2": "#501b1f",
+    "surface-3": "#541f24",
+    "text-primary": "#f6eced",
+    "text-secondary": "#e4c4c7",
+    "text-muted": "#cc8f93"
+  },
+  "roles": {
+    "accent": "#c75e60",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

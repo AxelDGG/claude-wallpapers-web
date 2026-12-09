@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-561",
+  "group": "one-piece",
+  "title": "Sunny in the Storm",
+  "blurb": "The Thousand Sunny rides a stormy swell on the right under glowing clouds and gulls, blue thunderheads over the sea to the left; sea spray drifts.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#536670",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#252d32",
+    "surface-1": "#2b3438",
+    "surface-2": "#343c40",
+    "surface-3": "#384044",
+    "text-primary": "#f1f2f3",
+    "text-secondary": "#d4d8db",
+    "text-muted": "#acb5ba"
+  },
+  "roles": {
+    "accent": "#5d84c0",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

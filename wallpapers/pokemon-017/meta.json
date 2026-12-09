@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-017",
+  "group": "pokemon",
+  "title": "HeartGold and SoulSilver",
+  "blurb": "The whole Johto cast and their Pokémon crowd the frame, the title moved to the left strip; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#958981",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dbd9d8",
+    "surface-1": "#e4e2e1",
+    "surface-2": "#ebe9e8",
+    "surface-3": "#ebe9e8",
+    "text-primary": "#161413",
+    "text-secondary": "#292624",
+    "text-muted": "#3e3936"
+  },
+  "roles": {
+    "accent": "#42332c",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

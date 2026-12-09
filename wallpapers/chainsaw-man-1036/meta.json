@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1036",
+  "group": "chainsaw-man",
+  "title": "Aki Hayakawa",
+  "blurb": "Aki in his suit on the right, hand over his eye, amid swirling orange and teal brushwork; embers drift and he sways.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#5f4b3f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#2a211c",
+    "surface-1": "#312823",
+    "surface-2": "#39312c",
+    "surface-3": "#3d3530",
+    "text-primary": "#f2f0ef",
+    "text-secondary": "#d7d2cf",
+    "text-muted": "#b2a8a2"
+  },
+  "roles": {
+    "accent": "#f28162",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

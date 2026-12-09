@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-949",
+  "group": "marvel-rivals",
+  "title": "Nightcrawler Silhouette",
+  "blurb": "Nightcrawler's minimal silhouette with glowing yellow eyes on the right over textured blue; motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#334e99",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#162344",
+    "surface-1": "#1d294a",
+    "surface-2": "#273251",
+    "surface-3": "#2b3655",
+    "text-primary": "#eef0f6",
+    "text-secondary": "#ccd2e5",
+    "text-muted": "#9daace"
+  },
+  "roles": {
+    "accent": "#d7c971",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

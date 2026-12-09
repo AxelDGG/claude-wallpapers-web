@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-1275",
+  "group": "minecraft",
+  "title": "Creeper Face",
+  "blurb": "The Creeper's dark face punched into a wall of soft green blocks, moved to the right with a light glow at the top; green motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#72b15e",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d5e0d2",
+    "surface-1": "#dee9db",
+    "surface-2": "#e5f0e2",
+    "surface-3": "#e5f0e2",
+    "text-primary": "#111a0e",
+    "text-secondary": "#1f311a",
+    "text-muted": "#2f4a27"
+  },
+  "roles": {
+    "accent": "#063301",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-620",
+  "group": "marvel-rivals",
+  "title": "Sins of Alchemax",
+  "blurb": "A roaring hero bursts with red light on the right over the Alchemax skyline; he floats gently and sparks drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#9c5875",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#462734",
+    "surface-1": "#4b2e3a",
+    "surface-2": "#533642",
+    "surface-3": "#563a46",
+    "text-primary": "#f7f1f3",
+    "text-secondary": "#e6d5dc",
+    "text-muted": "#cfaebc"
+  },
+  "roles": {
+    "accent": "#e97d84",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

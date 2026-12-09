@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-717",
+  "group": "marvel-rivals",
+  "title": "And Then There Were None",
+  "blurb": "Heroes clash in a golden sandstorm, a girl blowing a bubble on the left and a giant bird-skull god on the right; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#a47557",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ddd6d1",
+    "surface-1": "#e7dfda",
+    "surface-2": "#eee6e0",
+    "surface-3": "#eee6e0",
+    "text-primary": "#18110d",
+    "text-secondary": "#2d2018",
+    "text-muted": "#443124"
+  },
+  "roles": {
+    "accent": "#452212",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

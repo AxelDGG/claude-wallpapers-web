@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-044",
+  "group": "pokemon",
+  "title": "Kanto Lines",
+  "blurb": "Neon line sketches of Bulbasaur and Charmander on the left, Pikachu and Squirtle on the right over charcoal; motes drift and the lines float.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#1d1d1e",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0d0d0d",
+    "surface-1": "#141414",
+    "surface-2": "#1d1d1e",
+    "surface-3": "#222223",
+    "text-primary": "#ececec",
+    "text-secondary": "#c6c6c6",
+    "text-muted": "#929292"
+  },
+  "roles": {
+    "accent": "#f2db6f",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

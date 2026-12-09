@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-126",
+  "group": "pokemon",
+  "title": "Greninja",
+  "blurb": "A flat-color Greninja leaps on the right of a deep blue field, tongue scarf trailing; motes drift and it floats.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#00599f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#002847",
+    "surface-1": "#072e4d",
+    "surface-2": "#113754",
+    "surface-3": "#163b58",
+    "text-primary": "#eaf1f7",
+    "text-secondary": "#bfd5e7",
+    "text-muted": "#84afd0"
+  },
+  "roles": {
+    "accent": "#5992c0",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

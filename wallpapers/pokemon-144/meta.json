@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-144",
+  "group": "pokemon",
+  "title": "Pixel Umbreon",
+  "blurb": "A pixel-art Umbreon sits on the right over deep teal; motes drift and it floats.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#008588",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#c2d8d9",
+    "surface-1": "#cae2e2",
+    "surface-2": "#d1e9e9",
+    "surface-3": "#d1e9e9",
+    "text-primary": "#001314",
+    "text-secondary": "#002526",
+    "text-muted": "#003739"
+  },
+  "roles": {
+    "accent": "#00494a",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

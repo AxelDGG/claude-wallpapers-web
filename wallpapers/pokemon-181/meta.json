@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-181",
+  "group": "pokemon",
+  "title": "Pokémon Red & Blue Title",
+  "blurb": "The Game Boy title screen: the Pokémon logo on the left and Red beside Snorlax on the right, in four shades of green.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#b0c98b",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dfe4d9",
+    "surface-1": "#e9ede3",
+    "surface-2": "#f0f5ea",
+    "surface-3": "#f0f5ea",
+    "text-primary": "#1a1e14",
+    "text-secondary": "#313826",
+    "text-muted": "#49543a"
+  },
+  "roles": {
+    "accent": "#2d3521",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

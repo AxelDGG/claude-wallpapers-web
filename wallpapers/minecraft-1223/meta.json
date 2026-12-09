@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-1223",
+  "group": "minecraft",
+  "title": "Steve Takes a Break",
+  "blurb": "A 3D render of Steve slumped against a diamond ore block with his diamond pickaxe, on the right of a plain pale grey-blue wall; Steve bobs and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#bdc6c2",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e2e3e2",
+    "surface-1": "#ebedec",
+    "surface-2": "#f3f4f4",
+    "surface-3": "#f3f4f4",
+    "text-primary": "#1c1d1d",
+    "text-secondary": "#343736",
+    "text-muted": "#4f5351"
+  },
+  "roles": {
+    "accent": "#00393b",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

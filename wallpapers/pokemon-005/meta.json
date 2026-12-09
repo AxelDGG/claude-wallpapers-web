@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-005",
+  "group": "pokemon",
+  "title": "Gengar",
+  "blurb": "Gengar grinning on the right over purple clouds, its name on the left; motes drift and Gengar floats.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#191a5d",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0b0b29",
+    "surface-1": "#121230",
+    "surface-2": "#1c1c38",
+    "surface-3": "#21213d",
+    "text-primary": "#ececf2",
+    "text-secondary": "#c5c5d6",
+    "text-muted": "#9091b1"
+  },
+  "roles": {
+    "accent": "#d45e88",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

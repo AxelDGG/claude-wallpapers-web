@@ -1,0 +1,28 @@
+{
+  "id": "snoopy-603",
+  "group": "snoopy",
+  "title": "Zigzag Jump",
+  "blurb": "A tiny bike rider flips off Charlie Brown's black zigzag on the right of a flat sunny yellow; the zigzag bobs gently and specks drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#fccf54",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ece5d0",
+    "surface-1": "#f6eed9",
+    "surface-2": "#fef6e0",
+    "surface-3": "#fef6e0",
+    "text-primary": "#251f0c",
+    "text-secondary": "#463917",
+    "text-muted": "#695623"
+  },
+  "roles": {
+    "accent": "#876f2d",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

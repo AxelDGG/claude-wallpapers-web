@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-035",
+  "group": "pokemon",
+  "title": "Kanto Friends",
+  "blurb": "Pikachu and Bulbasaur on the left, Charmander and Squirtle on the right, painted small over warm cream; motes drift and they float.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#fee9b9",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ece9e1",
+    "surface-1": "#f7f3eb",
+    "surface-2": "#fefbf2",
+    "surface-3": "#fefbf2",
+    "text-primary": "#26221b",
+    "text-secondary": "#474133",
+    "text-muted": "#6a614d"
+  },
+  "roles": {
+    "accent": "#9c3a12",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

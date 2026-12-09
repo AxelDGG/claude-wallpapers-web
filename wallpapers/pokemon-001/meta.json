@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-001",
+  "group": "pokemon",
+  "title": "Pixel Pokémon Center",
+  "blurb": "An isometric pixel-art Pokémon Center bustling with trainers sits on the right of a midnight-blue field; motes drift and it floats.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#010029",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#000012",
+    "surface-1": "#080719",
+    "surface-2": "#121123",
+    "surface-3": "#171627",
+    "text-primary": "#eaeaed",
+    "text-secondary": "#bfbfc9",
+    "text-muted": "#858498"
+  },
+  "roles": {
+    "accent": "#a16288",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

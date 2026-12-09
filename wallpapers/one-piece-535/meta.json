@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-535",
+  "group": "one-piece",
+  "title": "Hancock and Luffy",
+  "blurb": "Boa Hancock leaps in on the left over violet, Luffy springs back on the right over gold; both float gently and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ead982",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e9e6d8",
+    "surface-1": "#f3f0e1",
+    "surface-2": "#fbf8e8",
+    "surface-3": "#fbf8e8",
+    "text-primary": "#232013",
+    "text-secondary": "#413c24",
+    "text-muted": "#625b36"
+  },
+  "roles": {
+    "accent": "#77630e",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

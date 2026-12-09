@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-429",
+  "group": "one-piece",
+  "title": "Zoro in Ink",
+  "blurb": "Zoro in black-and-white ink with his red sash and three swords, moved to the right of a pale grey wall; ink motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#c0c0c0",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e2e2e2",
+    "surface-1": "#ececec",
+    "surface-2": "#f3f3f3",
+    "surface-3": "#f3f3f3",
+    "text-primary": "#1c1c1c",
+    "text-secondary": "#353535",
+    "text-muted": "#505050"
+  },
+  "roles": {
+    "accent": "#4c0311",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

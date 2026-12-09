@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1027",
+  "group": "chainsaw-man",
+  "title": "Power",
+  "blurb": "Power hugging herself on the right, split red and violet behind her; motes drift and she sways.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#b64d50",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#512224",
+    "surface-1": "#57292a",
+    "surface-2": "#5e3233",
+    "surface-3": "#613637",
+    "text-primary": "#f9f0f0",
+    "text-secondary": "#ecd2d3",
+    "text-muted": "#dba9aa"
+  },
+  "roles": {
+    "accent": "#da8b8d",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

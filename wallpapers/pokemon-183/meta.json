@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-183",
+  "group": "pokemon",
+  "title": "Keep Calm and Snorlax",
+  "blurb": "“Keep Calm and” with a Poké Ball on the left, and a sleeping Snorlax on the right, white on navy; Snorlax floats.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#1e3348",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0d1620",
+    "surface-1": "#141d27",
+    "surface-2": "#1e272f",
+    "surface-3": "#232b34",
+    "text-primary": "#eceef0",
+    "text-secondary": "#c6ccd1",
+    "text-muted": "#929da7"
+  },
+  "roles": {
+    "accent": "#86919a",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

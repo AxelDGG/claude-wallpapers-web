@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-1191",
+  "group": "minecraft",
+  "title": "Cherry Grove River",
+  "blurb": "A Minecraft cherry grove at sunset: pink blossom trees on both banks of a winding blue river, a cherry-wood house on the right; petals drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#b48e6d",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e0dad4",
+    "surface-1": "#eae3dd",
+    "surface-2": "#f1eae4",
+    "surface-3": "#f1eae4",
+    "text-primary": "#1b1510",
+    "text-secondary": "#32271e",
+    "text-muted": "#4b3b2d"
+  },
+  "roles": {
+    "accent": "#1f321f",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

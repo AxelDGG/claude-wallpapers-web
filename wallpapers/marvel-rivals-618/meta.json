@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-618",
+  "group": "marvel-rivals",
+  "title": "Night at the Museum",
+  "blurb": "Deadpool raises his flag on the right over a museum of dinosaurs and fighters; he floats gently and embers drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ac856c",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#dfd8d4",
+    "surface-1": "#e8e2dd",
+    "surface-2": "#f0e9e4",
+    "surface-3": "#f0e9e4",
+    "text-primary": "#191310",
+    "text-secondary": "#30251e",
+    "text-muted": "#48372d"
+  },
+  "roles": {
+    "accent": "#3f110d",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

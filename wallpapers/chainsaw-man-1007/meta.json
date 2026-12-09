@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1007",
+  "group": "chainsaw-man",
+  "title": "Denji and Pochita",
+  "blurb": "Denji revving his chainsaw with Pochita on his shoulder, on the right against clean white; dots drift and they float.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ffffff",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ededed",
+    "surface-1": "#f7f7f7",
+    "surface-2": "#ffffff",
+    "surface-3": "#ffffff",
+    "text-primary": "#262626",
+    "text-secondary": "#474747",
+    "text-muted": "#6b6b6b"
+  },
+  "roles": {
+    "accent": "#10575c",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

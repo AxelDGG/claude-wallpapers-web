@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1155",
+  "group": "jujutsu-kaisen",
+  "title": "Nanami",
+  "blurb": "Nanami with his eyes closed in the right strip against a deep blue gradient; he floats gently and soft motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#183cb5",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0a1b51",
+    "surface-1": "#122156",
+    "surface-2": "#1b2a5d",
+    "surface-3": "#202f61",
+    "text-primary": "#eceff9",
+    "text-secondary": "#c5ceec",
+    "text-muted": "#90a1db"
+  },
+  "roles": {
+    "accent": "#6279c1",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

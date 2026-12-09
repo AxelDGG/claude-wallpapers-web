@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-410",
+  "group": "one-piece",
+  "title": "Gear 5 Luffy",
+  "blurb": "Gear 5 Luffy grinning on the left with white flame hair, his lightning fist reaching across to the right; sparks drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#bdcfe3",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e2e5e8",
+    "surface-1": "#ebeef2",
+    "surface-2": "#f3f6f9",
+    "surface-3": "#f3f6f9",
+    "text-primary": "#1c1f22",
+    "text-secondary": "#34393f",
+    "text-muted": "#4f565f"
+  },
+  "roles": {
+    "accent": "#7a0628",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

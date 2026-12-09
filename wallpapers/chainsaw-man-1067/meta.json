@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1067",
+  "group": "chainsaw-man",
+  "title": "Himeno",
+  "blurb": "Himeno with her eyepatch hair and loose tie on the left, against flat green; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#4dc679",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#cfe3d6",
+    "surface-1": "#d8eddf",
+    "surface-2": "#def4e6",
+    "surface-3": "#def4e6",
+    "text-primary": "#0b1d12",
+    "text-secondary": "#153721",
+    "text-muted": "#205332"
+  },
+  "roles": {
+    "accent": "#002e3a",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

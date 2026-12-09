@@ -1,0 +1,28 @@
+{
+  "id": "snoopy-576",
+  "group": "snoopy",
+  "title": "Homer on the Doghouse",
+  "blurb": "A grumpy Snoopy on the left glares across the lawn at Homer Simpson sprawled on his red doghouse on the right, under a blue sky; the doghouse bobs and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#77c2d1",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d6e2e5",
+    "surface-1": "#dfecef",
+    "surface-2": "#e6f4f6",
+    "surface-3": "#e6f4f6",
+    "text-primary": "#111d1f",
+    "text-secondary": "#21363a",
+    "text-muted": "#315157"
+  },
+  "roles": {
+    "accent": "#890101",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

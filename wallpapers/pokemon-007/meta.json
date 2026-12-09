@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-007",
+  "group": "pokemon",
+  "title": "Ghost Parade",
+  "blurb": "A violet crowd of ghost Pokémon with Gengar grinning at the center and more Gengar peeking from the right; motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#3a105f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#1a072a",
+    "surface-1": "#200e31",
+    "surface-2": "#2a1839",
+    "surface-3": "#2e1d3d",
+    "text-primary": "#efebf2",
+    "text-secondary": "#cdc3d7",
+    "text-muted": "#a08cb2"
+  },
+  "roles": {
+    "accent": "#a75bc7",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1078",
+  "group": "chainsaw-man",
+  "title": "Makima Sketch",
+  "blurb": "A red-washed sketch of Makima with scribbled-out eyes, on the right against deep red; motes drift and she sways.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#c23636",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#571818",
+    "surface-1": "#5c1f1f",
+    "surface-2": "#632828",
+    "surface-3": "#662d2d",
+    "text-primary": "#faeeee",
+    "text-secondary": "#efcccc",
+    "text-muted": "#e19e9e"
+  },
+  "roles": {
+    "accent": "#d37b7b",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

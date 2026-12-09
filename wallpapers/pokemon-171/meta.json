@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-171",
+  "group": "pokemon",
+  "title": "Mega Lucario",
+  "blurb": "A flat-color Mega Lucario in a fighting stance on the right of a teal backdrop; it floats and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#488ca5",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ced9de",
+    "surface-1": "#d7e3e7",
+    "surface-2": "#deeaee",
+    "surface-3": "#deeaee",
+    "text-primary": "#0a1518",
+    "text-secondary": "#14272e",
+    "text-muted": "#1e3a45"
+  },
+  "roles": {
+    "accent": "#5f201d",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

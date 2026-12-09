@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-616",
+  "group": "marvel-rivals",
+  "title": "Gambit and Rogue Picnic",
+  "blurb": "Gambit lounges on the left and Rogue sits on the right at a sunny garden picnic; Rogue floats gently and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#899dae",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d9dcdf",
+    "surface-1": "#e2e6e9",
+    "surface-2": "#e9edf0",
+    "surface-3": "#e9edf0",
+    "text-primary": "#14171a",
+    "text-secondary": "#262b30",
+    "text-muted": "#394149"
+  },
+  "roles": {
+    "accent": "#32202c",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

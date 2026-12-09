@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-070",
+  "group": "pokemon",
+  "title": "Kanto Splatter",
+  "blurb": "Pikachu, Charmander, Bulbasaur and Squirtle in paint splatter on the right of a charcoal field; motes drift and they float.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#181d20",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0a0d0e",
+    "surface-1": "#121415",
+    "surface-2": "#1b1d1f",
+    "surface-3": "#202224",
+    "text-primary": "#ececed",
+    "text-secondary": "#c5c6c7",
+    "text-muted": "#909293"
+  },
+  "roles": {
+    "accent": "#a69162",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

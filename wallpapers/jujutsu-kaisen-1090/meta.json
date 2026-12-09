@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1090",
+  "group": "jujutsu-kaisen",
+  "title": "Jujutsu High",
+  "blurb": "The Jujutsu Kaisen cast in grey strips on red, framed so Gojo's blue eye sits right of the chat; dust motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#751818",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#340a0a",
+    "surface-1": "#3a1212",
+    "surface-2": "#421b1b",
+    "surface-3": "#462020",
+    "text-primary": "#f3ecec",
+    "text-secondary": "#dcc5c5",
+    "text-muted": "#bc9090"
+  },
+  "roles": {
+    "accent": "#f75e5b",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

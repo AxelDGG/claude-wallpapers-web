@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1057",
+  "group": "chainsaw-man",
+  "title": "Kobeni",
+  "blurb": "Kobeni in tears, hands on her cheeks, on the right against flat red; motes drift and she sways.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#c84d4f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e3cfcf",
+    "surface-1": "#edd8d8",
+    "surface-2": "#f5dedf",
+    "surface-3": "#f5dedf",
+    "text-primary": "#1e0b0b",
+    "text-secondary": "#381516",
+    "text-muted": "#542021"
+  },
+  "roles": {
+    "accent": "#662728",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

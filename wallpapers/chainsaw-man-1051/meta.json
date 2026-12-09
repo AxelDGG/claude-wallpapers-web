@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1051",
+  "group": "chainsaw-man",
+  "title": "Reze",
+  "blurb": "A close pencil sketch of Reze looking aside, on the left against white; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ffffff",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ededed",
+    "surface-1": "#f7f7f7",
+    "surface-2": "#ffffff",
+    "surface-3": "#ffffff",
+    "text-primary": "#262626",
+    "text-secondary": "#474747",
+    "text-muted": "#6b6b6b"
+  },
+  "roles": {
+    "accent": "#747576",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-468",
+  "group": "one-piece",
+  "title": "Law Naps on Bepo",
+  "blurb": "Chibi Law dozes on Bepo with a tiny chick on his hat, moved to the right of a soft cream wall; the pair bobs and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#f9f9c9",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ecece4",
+    "surface-1": "#f6f6ed",
+    "surface-2": "#fdfdf5",
+    "surface-3": "#fdfdf5",
+    "text-primary": "#25251e",
+    "text-secondary": "#454538",
+    "text-muted": "#686854"
+  },
+  "roles": {
+    "accent": "#764222",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-143",
+  "group": "pokemon",
+  "title": "Umbreon in Ink",
+  "blurb": "Umbreon sits in a sweep of black ink brushstrokes on the right of a grey field; motes drift and it floats.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#7c7f80",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d7d7d7",
+    "surface-1": "#e0e1e1",
+    "surface-2": "#e7e7e8",
+    "surface-3": "#e7e7e8",
+    "text-primary": "#121313",
+    "text-secondary": "#222323",
+    "text-muted": "#343535"
+  },
+  "roles": {
+    "accent": "#666634",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

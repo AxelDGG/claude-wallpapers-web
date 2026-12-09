@@ -1,0 +1,28 @@
+{
+  "id": "one-piece-408",
+  "group": "one-piece",
+  "title": "Gear 5 Moon",
+  "blurb": "Gear 5 Luffy's silhouette leaping across a full moon on the right, laughing HAHA clouds on the left; the moon floats and stars drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#1c2022",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#0c0e0f",
+    "surface-1": "#131516",
+    "surface-2": "#1d1f20",
+    "surface-3": "#222424",
+    "text-primary": "#eceded",
+    "text-secondary": "#c6c7c7",
+    "text-muted": "#929394"
+  },
+  "roles": {
+    "accent": "#c998af",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

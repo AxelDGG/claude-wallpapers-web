@@ -1,0 +1,28 @@
+{
+  "id": "marvel-rivals-640",
+  "group": "marvel-rivals",
+  "title": "Duelist Daredevil",
+  "blurb": "Daredevil glares from the right, his DUELIST DAREDEVIL title on the left over red and white slashes; embers drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#d93e61",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e6ccd2",
+    "surface-1": "#f0d5db",
+    "surface-2": "#f8dce2",
+    "surface-3": "#f8dce2",
+    "text-primary": "#20090e",
+    "text-secondary": "#3c111b",
+    "text-muted": "#5b1a28"
+  },
+  "roles": {
+    "accent": "#6c1328",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

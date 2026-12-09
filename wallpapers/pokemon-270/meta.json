@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-270",
+  "group": "pokemon",
+  "title": "Arcanine",
+  "blurb": "A flat-color Arcanine peeks in from the right edge of an orange field; it floats and ember motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ed7434",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ead5cb",
+    "surface-1": "#f4dfd3",
+    "surface-2": "#fbe5da",
+    "surface-3": "#fbe5da",
+    "text-primary": "#231107",
+    "text-secondary": "#42200e",
+    "text-muted": "#633015"
+  },
+  "roles": {
+    "accent": "#823f1c",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

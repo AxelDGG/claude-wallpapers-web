@@ -1,0 +1,28 @@
+{
+  "id": "pokemon-151",
+  "group": "pokemon",
+  "title": "Madoka and Sylveon",
+  "blurb": "Madoka with Sylveon, Skitty, Cottonee and Audino on the right of a soft pink field; petals of light drift and they float.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#fedddc",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#ece7e7",
+    "surface-1": "#f7f1f1",
+    "surface-2": "#fef8f8",
+    "surface-3": "#fef8f8",
+    "text-primary": "#262121",
+    "text-secondary": "#473d3d",
+    "text-muted": "#6a5c5c"
+  },
+  "roles": {
+    "accent": "#a0285a",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

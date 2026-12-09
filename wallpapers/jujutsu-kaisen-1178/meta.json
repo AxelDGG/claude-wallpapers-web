@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1178",
+  "group": "jujutsu-kaisen",
+  "title": "Mahoraga",
+  "blurb": "Mahoraga's wheel and fanged head framed left of the chat, its painted arm reaching into the right strip through grey smoke; pale motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#3a3f3f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#1a1c1c",
+    "surface-1": "#202323",
+    "surface-2": "#2a2c2c",
+    "surface-3": "#2e3030",
+    "text-primary": "#efefef",
+    "text-secondary": "#cdcfcf",
+    "text-muted": "#a0a2a2"
+  },
+  "roles": {
+    "accent": "#a4aaaa",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

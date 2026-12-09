@@ -1,0 +1,28 @@
+{
+  "id": "jujutsu-kaisen-1166",
+  "group": "jujutsu-kaisen",
+  "title": "Maki Unleashed",
+  "blurb": "Scarred Maki in a long black coat on the right of a flat grey field; the coat floats gently and motes drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#4f4f4f",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#232323",
+    "surface-1": "#2a2a2a",
+    "surface-2": "#323232",
+    "surface-3": "#373737",
+    "text-primary": "#f0f0f0",
+    "text-secondary": "#d3d3d3",
+    "text-muted": "#aaaaaa"
+  },
+  "roles": {
+    "accent": "#928995",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

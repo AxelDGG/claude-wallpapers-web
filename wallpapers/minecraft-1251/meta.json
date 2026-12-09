@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-1251",
+  "group": "minecraft",
+  "title": "Under the Cherry Canopy",
+  "blurb": "A low view under Minecraft cherry trees: pink-petal grass in the foreground, dark trunks and lanterns on the right, blue sky on the left; petals drift.",
+  "window": "dark",
+  "glass": {
+    "blur": 18,
+    "tint": "#434535",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#1e1f17",
+    "surface-1": "#24251e",
+    "surface-2": "#2d2e28",
+    "surface-3": "#32332c",
+    "text-primary": "#eff0ee",
+    "text-secondary": "#d0d0cc",
+    "text-muted": "#a4a59e"
+  },
+  "roles": {
+    "accent": "#c3c886",
+    "danger": "#ef7a6e",
+    "success": "#8fd47a",
+    "warning": "#e8c35a",
+    "pro": "#b9a6ee"
+  }
+}

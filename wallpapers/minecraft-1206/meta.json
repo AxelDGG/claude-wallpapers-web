@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-1206",
+  "group": "minecraft",
+  "title": "Wild Update Collage",
+  "blurb": "A tilted Minecraft world collage: Alex with her sword on the left over a swamp, the Warden's deep dark below, Steve's boat and a coral sea on the right; bubbles drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#4a9098",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#cedadb",
+    "surface-1": "#d7e3e5",
+    "surface-2": "#deebec",
+    "surface-3": "#deebec",
+    "text-primary": "#0b1516",
+    "text-secondary": "#14282a",
+    "text-muted": "#1f3c3f"
+  },
+  "roles": {
+    "accent": "#003782",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

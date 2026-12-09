@@ -1,0 +1,28 @@
+{
+  "id": "minecraft-1276",
+  "group": "minecraft",
+  "title": "Steve and Friends",
+  "blurb": "Steve charges in on the right with his pickaxe while the wolf, pig, creeper and chickens fill a sunny blocky meadow; Steve bobs and motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#848260",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#d8d8d2",
+    "surface-1": "#e1e1db",
+    "surface-2": "#e8e8e2",
+    "surface-3": "#e8e8e2",
+    "text-primary": "#13130e",
+    "text-secondary": "#24241a",
+    "text-muted": "#373628"
+  },
+  "roles": {
+    "accent": "#005e51",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}

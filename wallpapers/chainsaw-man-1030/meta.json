@@ -1,0 +1,28 @@
+{
+  "id": "chainsaw-man-1030",
+  "group": "chainsaw-man",
+  "title": "Power",
+  "blurb": "Power glancing back over her shoulder on the left, against soft blush pink; motes drift.",
+  "window": "light",
+  "glass": {
+    "blur": 18,
+    "tint": "#ecdbdb",
+    "opacity": 0.62
+  },
+  "anchors": {
+    "surface-0": "#e9e7e7",
+    "surface-1": "#f4f1f1",
+    "surface-2": "#fbf8f8",
+    "surface-3": "#fbf8f8",
+    "text-primary": "#232020",
+    "text-secondary": "#423d3d",
+    "text-muted": "#635b5b"
+  },
+  "roles": {
+    "accent": "#3f0d0d",
+    "danger": "#b03a36",
+    "success": "#38743f",
+    "warning": "#8c5d10",
+    "pro": "#94507a"
+  }
+}
